@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T23:21:49.920Z",
-  "periods": 332,
+  "generated_at": "2026-11-29T23:44:35.125Z",
+  "periods": 333,
   "warmup": 30,
   "activeConfig": {
     "label": "zodiac+gap · number+omission · w30/50/80/100",
@@ -85,15 +85,15 @@
     }
   },
   "temporalFactorStudy": {
-    "generated_at": "2026-11-28T23:21:30.233Z",
-    "periods": 332,
+    "generated_at": "2026-11-29T23:44:15.443Z",
+    "periods": 333,
     "warmup": 30,
     "naturalRates": {
-      "totalTransitions": 331,
+      "totalTransitions": 332,
       "sameZodiacCount": 22,
-      "sameZodiacRate": 0.0665,
+      "sameZodiacRate": 0.0663,
       "sameNumberCount": 4,
-      "sameNumberRate": 0.0121
+      "sameNumberRate": 0.012
     },
     "splits": {
       "development": {
@@ -103,12 +103,12 @@
       },
       "validation": {
         "startIssue": 2026212,
-        "endIssue": 2026271,
-        "samples": 60
+        "endIssue": 2026272,
+        "samples": 61
       },
       "holdout": {
-        "startIssue": 2026272,
-        "endIssue": 2026332,
+        "startIssue": 2026273,
+        "endIssue": 2026333,
         "samples": 61
       }
     },
@@ -136,92 +136,92 @@
         "netToDrawdown": 3.9823
       },
       "validation": {
-        "totalPeriods": 60,
-        "betPeriods": 60,
-        "totalStake": 6000,
+        "totalPeriods": 61,
+        "betPeriods": 61,
+        "totalStake": 6100,
         "hitCount": 16,
-        "hitRate": 0.2667,
-        "hitRate10": 0.3,
+        "hitRate": 0.2623,
+        "hitRate10": 0.2,
         "hitRate20": 0.25,
         "hitRate30": 0.2667,
-        "cumulativeNet": 1520,
-        "roi": 0.2533,
-        "avgPerPeriod": 25.3333,
+        "cumulativeNet": 1420,
+        "roi": 0.2328,
+        "avgPerPeriod": 23.2787,
         "maxConsecutiveMiss": 8,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 3,
         "maxDrawdown": 800,
-        "maxDrawdownRate": 0.1333,
-        "currentDrawdown": 330,
-        "finalBankroll": 2520,
+        "maxDrawdownRate": 0.1311,
+        "currentDrawdown": 430,
+        "finalBankroll": 2420,
         "peakBankroll": 2850,
-        "profitPeriodRatio": 0.2667,
-        "netToDrawdown": 1.9
+        "profitPeriodRatio": 0.2623,
+        "netToDrawdown": 1.775
       },
       "calibrationValidation": {
-        "totalPeriods": 60,
-        "betPeriods": 60,
-        "totalStake": 6000,
+        "totalPeriods": 61,
+        "betPeriods": 61,
+        "totalStake": 6100,
         "hitCount": 16,
-        "hitRate": 0.2667,
-        "hitRate10": 0.3,
+        "hitRate": 0.2623,
+        "hitRate10": 0.2,
         "hitRate20": 0.25,
         "hitRate30": 0.2667,
-        "cumulativeNet": 1520,
-        "roi": 0.2533,
-        "avgPerPeriod": 25.3333,
+        "cumulativeNet": 1420,
+        "roi": 0.2328,
+        "avgPerPeriod": 23.2787,
         "maxConsecutiveMiss": 8,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 3,
         "maxDrawdown": 800,
-        "maxDrawdownRate": 0.1333,
-        "currentDrawdown": 330,
-        "finalBankroll": 2520,
+        "maxDrawdownRate": 0.1311,
+        "currentDrawdown": 430,
+        "finalBankroll": 2420,
         "peakBankroll": 2850,
-        "profitPeriodRatio": 0.2667,
-        "netToDrawdown": 1.9
+        "profitPeriodRatio": 0.2623,
+        "netToDrawdown": 1.775
       },
       "holdout": {
         "totalPeriods": 61,
         "betPeriods": 61,
         "totalStake": 5940,
-        "hitCount": 12,
-        "hitRate": 0.1967,
-        "hitRate10": 0.1,
+        "hitCount": 13,
+        "hitRate": 0.2131,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2333,
-        "cumulativeNet": -300,
-        "roi": -0.0505,
-        "avgPerPeriod": -4.918,
+        "cumulativeNet": 170,
+        "roi": 0.0286,
+        "avgPerPeriod": 2.7869,
         "maxConsecutiveMiss": 12,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1120,
         "maxDrawdownRate": 0.1886,
-        "currentDrawdown": 790,
-        "finalBankroll": 700,
-        "peakBankroll": 1490,
-        "profitPeriodRatio": 0.1967,
-        "netToDrawdown": -0.2679
+        "currentDrawdown": 420,
+        "finalBankroll": 1170,
+        "peakBankroll": 1590,
+        "profitPeriodRatio": 0.2131,
+        "netToDrawdown": 0.1518
       },
       "fullWalkForward": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 30000,
-        "hitCount": 76,
-        "hitRate": 0.2517,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 30100,
+        "hitCount": 77,
+        "hitRate": 0.2541,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2333,
-        "cumulativeNet": 5720,
-        "roi": 0.1907,
-        "avgPerPeriod": 18.9404,
+        "cumulativeNet": 6090,
+        "roi": 0.2023,
+        "avgPerPeriod": 20.099,
         "maxConsecutiveMiss": 12,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1130,
-        "maxDrawdownRate": 0.0377,
-        "currentDrawdown": 790,
-        "finalBankroll": 6720,
+        "maxDrawdownRate": 0.0375,
+        "currentDrawdown": 420,
+        "finalBankroll": 7090,
         "peakBankroll": 7510,
-        "profitPeriodRatio": 0.2517,
-        "netToDrawdown": 5.0619
+        "profitPeriodRatio": 0.2541,
+        "netToDrawdown": 5.3894
       }
     },
     "sensitivity": {
@@ -965,92 +965,92 @@
           "netToDrawdown": 3.9823
         },
         "validation": {
-          "totalPeriods": 60,
-          "betPeriods": 60,
-          "totalStake": 6000,
+          "totalPeriods": 61,
+          "betPeriods": 61,
+          "totalStake": 6100,
           "hitCount": 16,
-          "hitRate": 0.2667,
-          "hitRate10": 0.3,
+          "hitRate": 0.2623,
+          "hitRate10": 0.2,
           "hitRate20": 0.25,
           "hitRate30": 0.2667,
-          "cumulativeNet": 1520,
-          "roi": 0.2533,
-          "avgPerPeriod": 25.3333,
+          "cumulativeNet": 1420,
+          "roi": 0.2328,
+          "avgPerPeriod": 23.2787,
           "maxConsecutiveMiss": 8,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 3,
           "maxDrawdown": 800,
-          "maxDrawdownRate": 0.1333,
-          "currentDrawdown": 330,
-          "finalBankroll": 2520,
+          "maxDrawdownRate": 0.1311,
+          "currentDrawdown": 430,
+          "finalBankroll": 2420,
           "peakBankroll": 2850,
-          "profitPeriodRatio": 0.2667,
-          "netToDrawdown": 1.9
+          "profitPeriodRatio": 0.2623,
+          "netToDrawdown": 1.775
         },
         "calibrationValidation": {
-          "totalPeriods": 60,
-          "betPeriods": 60,
-          "totalStake": 6000,
+          "totalPeriods": 61,
+          "betPeriods": 61,
+          "totalStake": 6100,
           "hitCount": 16,
-          "hitRate": 0.2667,
-          "hitRate10": 0.3,
+          "hitRate": 0.2623,
+          "hitRate10": 0.2,
           "hitRate20": 0.25,
           "hitRate30": 0.2667,
-          "cumulativeNet": 1520,
-          "roi": 0.2533,
-          "avgPerPeriod": 25.3333,
+          "cumulativeNet": 1420,
+          "roi": 0.2328,
+          "avgPerPeriod": 23.2787,
           "maxConsecutiveMiss": 8,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 3,
           "maxDrawdown": 800,
-          "maxDrawdownRate": 0.1333,
-          "currentDrawdown": 330,
-          "finalBankroll": 2520,
+          "maxDrawdownRate": 0.1311,
+          "currentDrawdown": 430,
+          "finalBankroll": 2420,
           "peakBankroll": 2850,
-          "profitPeriodRatio": 0.2667,
-          "netToDrawdown": 1.9
+          "profitPeriodRatio": 0.2623,
+          "netToDrawdown": 1.775
         },
         "holdout": {
           "totalPeriods": 61,
           "betPeriods": 61,
           "totalStake": 5940,
-          "hitCount": 12,
-          "hitRate": 0.1967,
-          "hitRate10": 0.1,
+          "hitCount": 13,
+          "hitRate": 0.2131,
+          "hitRate10": 0.2,
           "hitRate20": 0.2,
           "hitRate30": 0.2333,
-          "cumulativeNet": -300,
-          "roi": -0.0505,
-          "avgPerPeriod": -4.918,
+          "cumulativeNet": 170,
+          "roi": 0.0286,
+          "avgPerPeriod": 2.7869,
           "maxConsecutiveMiss": 12,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 0,
           "maxDrawdown": 1120,
           "maxDrawdownRate": 0.1886,
-          "currentDrawdown": 790,
-          "finalBankroll": 700,
-          "peakBankroll": 1490,
-          "profitPeriodRatio": 0.1967,
-          "netToDrawdown": -0.2679
+          "currentDrawdown": 420,
+          "finalBankroll": 1170,
+          "peakBankroll": 1590,
+          "profitPeriodRatio": 0.2131,
+          "netToDrawdown": 0.1518
         },
         "fullWalkForward": {
-          "totalPeriods": 302,
-          "betPeriods": 302,
-          "totalStake": 30000,
-          "hitCount": 76,
-          "hitRate": 0.2517,
-          "hitRate10": 0.1,
+          "totalPeriods": 303,
+          "betPeriods": 303,
+          "totalStake": 30100,
+          "hitCount": 77,
+          "hitRate": 0.2541,
+          "hitRate10": 0.2,
           "hitRate20": 0.2,
           "hitRate30": 0.2333,
-          "cumulativeNet": 5720,
-          "roi": 0.1907,
-          "avgPerPeriod": 18.9404,
+          "cumulativeNet": 6090,
+          "roi": 0.2023,
+          "avgPerPeriod": 20.099,
           "maxConsecutiveMiss": 12,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 0,
           "maxDrawdown": 1130,
-          "maxDrawdownRate": 0.0377,
-          "currentDrawdown": 790,
-          "finalBankroll": 6720,
+          "maxDrawdownRate": 0.0375,
+          "currentDrawdown": 420,
+          "finalBankroll": 7090,
           "peakBankroll": 7510,
-          "profitPeriodRatio": 0.2517,
-          "netToDrawdown": 5.0619
+          "profitPeriodRatio": 0.2541,
+          "netToDrawdown": 5.3894
         },
         "segments": {
           "development": [
@@ -1061,17 +1061,17 @@
           "validation": [
             0.175,
             0.41,
-            0.175
+            0.119
           ],
           "calibrationValidation": [
             0.175,
             0.41,
-            0.175
+            0.119
           ],
           "holdout": [
             0.175,
             -0.25,
-            -0.0874
+            0.1408
           ]
         }
       },
@@ -1099,92 +1099,92 @@
           "netToDrawdown": 3.6585
         },
         "validation": {
-          "totalPeriods": 60,
-          "betPeriods": 60,
-          "totalStake": 6000,
+          "totalPeriods": 61,
+          "betPeriods": 61,
+          "totalStake": 6100,
           "hitCount": 16,
-          "hitRate": 0.2667,
-          "hitRate10": 0.3,
+          "hitRate": 0.2623,
+          "hitRate10": 0.2,
           "hitRate20": 0.25,
           "hitRate30": 0.2667,
-          "cumulativeNet": 1520,
-          "roi": 0.2533,
-          "avgPerPeriod": 25.3333,
+          "cumulativeNet": 1420,
+          "roi": 0.2328,
+          "avgPerPeriod": 23.2787,
           "maxConsecutiveMiss": 8,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 3,
           "maxDrawdown": 800,
-          "maxDrawdownRate": 0.1333,
-          "currentDrawdown": 330,
-          "finalBankroll": 2520,
+          "maxDrawdownRate": 0.1311,
+          "currentDrawdown": 430,
+          "finalBankroll": 2420,
           "peakBankroll": 2850,
-          "profitPeriodRatio": 0.2667,
-          "netToDrawdown": 1.9
+          "profitPeriodRatio": 0.2623,
+          "netToDrawdown": 1.775
         },
         "calibrationValidation": {
-          "totalPeriods": 60,
-          "betPeriods": 60,
-          "totalStake": 6000,
+          "totalPeriods": 61,
+          "betPeriods": 61,
+          "totalStake": 6100,
           "hitCount": 16,
-          "hitRate": 0.2667,
-          "hitRate10": 0.3,
+          "hitRate": 0.2623,
+          "hitRate10": 0.2,
           "hitRate20": 0.25,
           "hitRate30": 0.2667,
-          "cumulativeNet": 1520,
-          "roi": 0.2533,
-          "avgPerPeriod": 25.3333,
+          "cumulativeNet": 1420,
+          "roi": 0.2328,
+          "avgPerPeriod": 23.2787,
           "maxConsecutiveMiss": 8,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 3,
           "maxDrawdown": 800,
-          "maxDrawdownRate": 0.1333,
-          "currentDrawdown": 330,
-          "finalBankroll": 2520,
+          "maxDrawdownRate": 0.1311,
+          "currentDrawdown": 430,
+          "finalBankroll": 2420,
           "peakBankroll": 2850,
-          "profitPeriodRatio": 0.2667,
-          "netToDrawdown": 1.9
+          "profitPeriodRatio": 0.2623,
+          "netToDrawdown": 1.775
         },
         "holdout": {
           "totalPeriods": 61,
           "betPeriods": 61,
           "totalStake": 6060,
-          "hitCount": 14,
-          "hitRate": 0.2295,
-          "hitRate10": 0.1,
+          "hitCount": 15,
+          "hitRate": 0.2459,
+          "hitRate10": 0.2,
           "hitRate20": 0.2,
           "hitRate30": 0.2333,
-          "cumulativeNet": 520,
-          "roi": 0.0858,
-          "avgPerPeriod": 8.5246,
+          "cumulativeNet": 990,
+          "roi": 0.1634,
+          "avgPerPeriod": 16.2295,
           "maxConsecutiveMiss": 10,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 0,
           "maxDrawdown": 1000,
           "maxDrawdownRate": 0.165,
-          "currentDrawdown": 790,
-          "finalBankroll": 1520,
-          "peakBankroll": 2310,
-          "profitPeriodRatio": 0.2295,
-          "netToDrawdown": 0.52
+          "currentDrawdown": 420,
+          "finalBankroll": 1990,
+          "peakBankroll": 2410,
+          "profitPeriodRatio": 0.2459,
+          "netToDrawdown": 0.99
         },
         "fullWalkForward": {
-          "totalPeriods": 302,
-          "betPeriods": 302,
-          "totalStake": 30120,
-          "hitCount": 78,
-          "hitRate": 0.2583,
-          "hitRate10": 0.1,
+          "totalPeriods": 303,
+          "betPeriods": 303,
+          "totalStake": 30220,
+          "hitCount": 79,
+          "hitRate": 0.2607,
+          "hitRate10": 0.2,
           "hitRate20": 0.2,
           "hitRate30": 0.2333,
-          "cumulativeNet": 6540,
-          "roi": 0.2171,
-          "avgPerPeriod": 21.6556,
+          "cumulativeNet": 6910,
+          "roi": 0.2287,
+          "avgPerPeriod": 22.8053,
           "maxConsecutiveMiss": 10,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 0,
           "maxDrawdown": 1230,
-          "maxDrawdownRate": 0.0408,
-          "currentDrawdown": 790,
-          "finalBankroll": 7540,
+          "maxDrawdownRate": 0.0407,
+          "currentDrawdown": 420,
+          "finalBankroll": 7910,
           "peakBankroll": 8330,
-          "profitPeriodRatio": 0.2583,
-          "netToDrawdown": 5.3171
+          "profitPeriodRatio": 0.2607,
+          "netToDrawdown": 5.6179
         },
         "segments": {
           "development": [
@@ -1195,17 +1195,17 @@
           "validation": [
             0.175,
             0.41,
-            0.175
+            0.119
           ],
           "calibrationValidation": [
             0.175,
             0.41,
-            0.175
+            0.119
           ],
           "holdout": [
             0.175,
             0.175,
-            -0.0874
+            0.1408
           ]
         }
       },
@@ -1233,92 +1233,92 @@
           "netToDrawdown": 4.8142
         },
         "validation": {
-          "totalPeriods": 60,
-          "betPeriods": 60,
-          "totalStake": 6000,
+          "totalPeriods": 61,
+          "betPeriods": 61,
+          "totalStake": 6100,
           "hitCount": 16,
-          "hitRate": 0.2667,
-          "hitRate10": 0.3,
+          "hitRate": 0.2623,
+          "hitRate10": 0.2,
           "hitRate20": 0.25,
           "hitRate30": 0.2667,
-          "cumulativeNet": 1520,
-          "roi": 0.2533,
-          "avgPerPeriod": 25.3333,
+          "cumulativeNet": 1420,
+          "roi": 0.2328,
+          "avgPerPeriod": 23.2787,
           "maxConsecutiveMiss": 8,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 3,
           "maxDrawdown": 800,
-          "maxDrawdownRate": 0.1333,
-          "currentDrawdown": 330,
-          "finalBankroll": 2520,
+          "maxDrawdownRate": 0.1311,
+          "currentDrawdown": 430,
+          "finalBankroll": 2420,
           "peakBankroll": 2850,
-          "profitPeriodRatio": 0.2667,
-          "netToDrawdown": 1.9
+          "profitPeriodRatio": 0.2623,
+          "netToDrawdown": 1.775
         },
         "calibrationValidation": {
-          "totalPeriods": 60,
-          "betPeriods": 60,
-          "totalStake": 6000,
+          "totalPeriods": 61,
+          "betPeriods": 61,
+          "totalStake": 6100,
           "hitCount": 16,
-          "hitRate": 0.2667,
-          "hitRate10": 0.3,
+          "hitRate": 0.2623,
+          "hitRate10": 0.2,
           "hitRate20": 0.25,
           "hitRate30": 0.2667,
-          "cumulativeNet": 1520,
-          "roi": 0.2533,
-          "avgPerPeriod": 25.3333,
+          "cumulativeNet": 1420,
+          "roi": 0.2328,
+          "avgPerPeriod": 23.2787,
           "maxConsecutiveMiss": 8,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 3,
           "maxDrawdown": 800,
-          "maxDrawdownRate": 0.1333,
-          "currentDrawdown": 330,
-          "finalBankroll": 2520,
+          "maxDrawdownRate": 0.1311,
+          "currentDrawdown": 430,
+          "finalBankroll": 2420,
           "peakBankroll": 2850,
-          "profitPeriodRatio": 0.2667,
-          "netToDrawdown": 1.9
+          "profitPeriodRatio": 0.2623,
+          "netToDrawdown": 1.775
         },
         "holdout": {
           "totalPeriods": 61,
           "betPeriods": 61,
           "totalStake": 5940,
-          "hitCount": 12,
-          "hitRate": 0.1967,
-          "hitRate10": 0.1,
+          "hitCount": 13,
+          "hitRate": 0.2131,
+          "hitRate10": 0.2,
           "hitRate20": 0.2,
           "hitRate30": 0.2333,
-          "cumulativeNet": -300,
-          "roi": -0.0505,
-          "avgPerPeriod": -4.918,
+          "cumulativeNet": 170,
+          "roi": 0.0286,
+          "avgPerPeriod": 2.7869,
           "maxConsecutiveMiss": 12,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 0,
           "maxDrawdown": 1120,
           "maxDrawdownRate": 0.1886,
-          "currentDrawdown": 790,
-          "finalBankroll": 700,
-          "peakBankroll": 1490,
-          "profitPeriodRatio": 0.1967,
-          "netToDrawdown": -0.2679
+          "currentDrawdown": 420,
+          "finalBankroll": 1170,
+          "peakBankroll": 1590,
+          "profitPeriodRatio": 0.2131,
+          "netToDrawdown": 0.1518
         },
         "fullWalkForward": {
-          "totalPeriods": 302,
-          "betPeriods": 302,
-          "totalStake": 30000,
-          "hitCount": 78,
-          "hitRate": 0.2583,
-          "hitRate10": 0.1,
+          "totalPeriods": 303,
+          "betPeriods": 303,
+          "totalStake": 30100,
+          "hitCount": 79,
+          "hitRate": 0.2607,
+          "hitRate10": 0.2,
           "hitRate20": 0.2,
           "hitRate30": 0.2333,
-          "cumulativeNet": 6660,
-          "roi": 0.222,
-          "avgPerPeriod": 22.053,
+          "cumulativeNet": 7030,
+          "roi": 0.2336,
+          "avgPerPeriod": 23.2013,
           "maxConsecutiveMiss": 12,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 0,
           "maxDrawdown": 1130,
-          "maxDrawdownRate": 0.0377,
-          "currentDrawdown": 790,
-          "finalBankroll": 7660,
+          "maxDrawdownRate": 0.0375,
+          "currentDrawdown": 420,
+          "finalBankroll": 8030,
           "peakBankroll": 8450,
-          "profitPeriodRatio": 0.2583,
-          "netToDrawdown": 5.8938
+          "profitPeriodRatio": 0.2607,
+          "netToDrawdown": 6.2212
         },
         "segments": {
           "development": [
@@ -1329,17 +1329,17 @@
           "validation": [
             0.175,
             0.41,
-            0.175
+            0.119
           ],
           "calibrationValidation": [
             0.175,
             0.41,
-            0.175
+            0.119
           ],
           "holdout": [
             0.175,
             -0.25,
-            -0.0874
+            0.1408
           ]
         }
       },
@@ -1367,92 +1367,92 @@
           "netToDrawdown": 4.4228
         },
         "validation": {
-          "totalPeriods": 60,
-          "betPeriods": 60,
-          "totalStake": 6000,
+          "totalPeriods": 61,
+          "betPeriods": 61,
+          "totalStake": 6100,
           "hitCount": 16,
-          "hitRate": 0.2667,
-          "hitRate10": 0.3,
+          "hitRate": 0.2623,
+          "hitRate10": 0.2,
           "hitRate20": 0.25,
           "hitRate30": 0.2667,
-          "cumulativeNet": 1520,
-          "roi": 0.2533,
-          "avgPerPeriod": 25.3333,
+          "cumulativeNet": 1420,
+          "roi": 0.2328,
+          "avgPerPeriod": 23.2787,
           "maxConsecutiveMiss": 8,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 3,
           "maxDrawdown": 800,
-          "maxDrawdownRate": 0.1333,
-          "currentDrawdown": 330,
-          "finalBankroll": 2520,
+          "maxDrawdownRate": 0.1311,
+          "currentDrawdown": 430,
+          "finalBankroll": 2420,
           "peakBankroll": 2850,
-          "profitPeriodRatio": 0.2667,
-          "netToDrawdown": 1.9
+          "profitPeriodRatio": 0.2623,
+          "netToDrawdown": 1.775
         },
         "calibrationValidation": {
-          "totalPeriods": 60,
-          "betPeriods": 60,
-          "totalStake": 6000,
+          "totalPeriods": 61,
+          "betPeriods": 61,
+          "totalStake": 6100,
           "hitCount": 16,
-          "hitRate": 0.2667,
-          "hitRate10": 0.3,
+          "hitRate": 0.2623,
+          "hitRate10": 0.2,
           "hitRate20": 0.25,
           "hitRate30": 0.2667,
-          "cumulativeNet": 1520,
-          "roi": 0.2533,
-          "avgPerPeriod": 25.3333,
+          "cumulativeNet": 1420,
+          "roi": 0.2328,
+          "avgPerPeriod": 23.2787,
           "maxConsecutiveMiss": 8,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 3,
           "maxDrawdown": 800,
-          "maxDrawdownRate": 0.1333,
-          "currentDrawdown": 330,
-          "finalBankroll": 2520,
+          "maxDrawdownRate": 0.1311,
+          "currentDrawdown": 430,
+          "finalBankroll": 2420,
           "peakBankroll": 2850,
-          "profitPeriodRatio": 0.2667,
-          "netToDrawdown": 1.9
+          "profitPeriodRatio": 0.2623,
+          "netToDrawdown": 1.775
         },
         "holdout": {
           "totalPeriods": 61,
           "betPeriods": 61,
           "totalStake": 6060,
-          "hitCount": 14,
-          "hitRate": 0.2295,
-          "hitRate10": 0.1,
+          "hitCount": 15,
+          "hitRate": 0.2459,
+          "hitRate10": 0.2,
           "hitRate20": 0.2,
           "hitRate30": 0.2333,
-          "cumulativeNet": 520,
-          "roi": 0.0858,
-          "avgPerPeriod": 8.5246,
+          "cumulativeNet": 990,
+          "roi": 0.1634,
+          "avgPerPeriod": 16.2295,
           "maxConsecutiveMiss": 10,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 0,
           "maxDrawdown": 1000,
           "maxDrawdownRate": 0.165,
-          "currentDrawdown": 790,
-          "finalBankroll": 1520,
-          "peakBankroll": 2310,
-          "profitPeriodRatio": 0.2295,
-          "netToDrawdown": 0.52
+          "currentDrawdown": 420,
+          "finalBankroll": 1990,
+          "peakBankroll": 2410,
+          "profitPeriodRatio": 0.2459,
+          "netToDrawdown": 0.99
         },
         "fullWalkForward": {
-          "totalPeriods": 302,
-          "betPeriods": 302,
-          "totalStake": 30120,
-          "hitCount": 80,
-          "hitRate": 0.2649,
-          "hitRate10": 0.1,
+          "totalPeriods": 303,
+          "betPeriods": 303,
+          "totalStake": 30220,
+          "hitCount": 81,
+          "hitRate": 0.2673,
+          "hitRate10": 0.2,
           "hitRate20": 0.2,
           "hitRate30": 0.2333,
-          "cumulativeNet": 7480,
-          "roi": 0.2483,
-          "avgPerPeriod": 24.7682,
+          "cumulativeNet": 7850,
+          "roi": 0.2598,
+          "avgPerPeriod": 25.9076,
           "maxConsecutiveMiss": 10,
-          "currentConsecutiveMiss": 2,
+          "currentConsecutiveMiss": 0,
           "maxDrawdown": 1230,
-          "maxDrawdownRate": 0.0408,
-          "currentDrawdown": 790,
-          "finalBankroll": 8480,
+          "maxDrawdownRate": 0.0407,
+          "currentDrawdown": 420,
+          "finalBankroll": 8850,
           "peakBankroll": 9270,
-          "profitPeriodRatio": 0.2649,
-          "netToDrawdown": 6.0813
+          "profitPeriodRatio": 0.2673,
+          "netToDrawdown": 6.3821
         },
         "segments": {
           "development": [
@@ -1463,17 +1463,17 @@
           "validation": [
             0.175,
             0.41,
-            0.175
+            0.119
           ],
           "calibrationValidation": [
             0.175,
             0.41,
-            0.175
+            0.119
           ],
           "holdout": [
             0.175,
             0.175,
-            -0.0874
+            0.1408
           ]
         }
       }
@@ -1488,11 +1488,11 @@
           "zodiacFactorChangedTop10Rate": 0.4254
         },
         "validation": {
-          "periods": 60,
+          "periods": 61,
           "zodiacFactorChangedTop3Count": 0,
           "zodiacFactorChangedTop3Rate": 0,
           "zodiacFactorChangedTop10Count": 34,
-          "zodiacFactorChangedTop10Rate": 0.5667
+          "zodiacFactorChangedTop10Rate": 0.5574
         },
         "holdout": {
           "periods": 61,
@@ -1502,11 +1502,11 @@
           "zodiacFactorChangedTop10Rate": 0.3115
         },
         "full": {
-          "periods": 302,
+          "periods": 303,
           "zodiacFactorChangedTop3Count": 0,
           "zodiacFactorChangedTop3Rate": 0,
           "zodiacFactorChangedTop10Count": 130,
-          "zodiacFactorChangedTop10Rate": 0.4305
+          "zodiacFactorChangedTop10Rate": 0.429
         }
       },
       "number": {
@@ -1516,9 +1516,9 @@
           "numberFactorChangedTop10Rate": 0.0331
         },
         "validation": {
-          "periods": 60,
+          "periods": 61,
           "numberFactorChangedTop10Count": 2,
-          "numberFactorChangedTop10Rate": 0.0333
+          "numberFactorChangedTop10Rate": 0.0328
         },
         "holdout": {
           "periods": 61,
@@ -1526,9 +1526,9 @@
           "numberFactorChangedTop10Rate": 0.0164
         },
         "full": {
-          "periods": 302,
+          "periods": 303,
           "numberFactorChangedTop10Count": 9,
-          "numberFactorChangedTop10Rate": 0.0298
+          "numberFactorChangedTop10Rate": 0.0297
         }
       }
     },
@@ -1681,22 +1681,22 @@
   },
   "calibration": {
     "method": "platt",
-    "samples": 14798,
+    "samples": 14847,
     "comparison": [
       {
         "method": "platt",
-        "samples": 14798,
-        "logLoss": 0.10036518868337764
+        "samples": 14847,
+        "logLoss": 0.10036405764366185
       },
       {
         "method": "isotonic",
-        "samples": 14798,
-        "logLoss": 0.09980151389814448
+        "samples": 14847,
+        "logLoss": 0.09980807765998709
       },
       {
         "method": "beta",
-        "samples": 14798,
-        "logLoss": 0.10214970681079054
+        "samples": 14847,
+        "logLoss": 0.10211985022732477
       }
     ]
   },
@@ -1708,13 +1708,13 @@
     "note": "命中率、收益与预算之间较平衡，是当前默认主策略。"
   },
   "conclusion": {
-    "sentence": "过去302次模拟中，该策略命中76次，历史命中率25.17%，按每期100元模拟累计收益+5720元；历史最大回撤1130元，最长连续12期未命中。",
-    "totalPeriods": 302,
-    "betPeriods": 302,
-    "hitCount": 76,
-    "hitRate": 0.2517,
-    "cumulativeNet": 5720,
-    "roi": 0.1907,
+    "sentence": "过去303次模拟中，该策略命中77次，历史命中率25.41%，按每期100元模拟累计收益+6090元；历史最大回撤1130元，最长连续12期未命中。",
+    "totalPeriods": 303,
+    "betPeriods": 303,
+    "hitCount": 77,
+    "hitRate": 0.2541,
+    "cumulativeNet": 6090,
+    "roi": 0.2023,
     "maxDrawdown": 1130,
     "maxConsecutiveMiss": 12
   },
@@ -1752,777 +1752,773 @@
   "gridSearch": {
     "configCount": 75,
     "splits": {
-      "trainValEnd": 271,
+      "trainValEnd": 272,
       "valStart": 211,
-      "testStart": 271
+      "testStart": 272
     },
     "bestConfigLabel": "zodiac+gap · number+omission · w30/50/80/100",
     "defaultMetrics": {
       "totalPeriods": 61,
       "betPeriods": 61,
       "totalStake": 5580,
-      "hitCount": 8,
-      "hitRate": 0.1311,
-      "hitRate10": 0.1,
-      "hitRate20": 0.2,
+      "hitCount": 9,
+      "hitRate": 0.1475,
+      "hitRate10": 0.2,
+      "hitRate20": 0.25,
       "hitRate30": 0.2,
-      "cumulativeNet": -1820,
-      "roi": -0.3262,
-      "avgPerPeriod": -29.8361,
-      "maxConsecutiveMiss": 18,
-      "currentConsecutiveMiss": 2,
-      "maxDrawdown": 2140,
-      "maxDrawdownRate": 0.3835,
-      "currentDrawdown": 1820,
-      "finalBankroll": -820,
+      "cumulativeNet": -1350,
+      "roi": -0.2419,
+      "avgPerPeriod": -22.1311,
+      "maxConsecutiveMiss": 17,
+      "currentConsecutiveMiss": 0,
+      "maxDrawdown": 2040,
+      "maxDrawdownRate": 0.3656,
+      "currentDrawdown": 1350,
+      "finalBankroll": -350,
       "peakBankroll": 1000,
-      "profitPeriodRatio": 0.1311,
-      "netToDrawdown": -0.8505,
+      "profitPeriodRatio": 0.1475,
+      "netToDrawdown": -0.6618,
       "series": {
         "bankroll": [
           {
-            "issue": 2026272,
+            "issue": 2026273,
             "value": 900
           },
           {
-            "issue": 2026273,
+            "issue": 2026274,
             "value": 800
           },
           {
-            "issue": 2026274,
+            "issue": 2026275,
             "value": 700
           },
           {
-            "issue": 2026275,
+            "issue": 2026276,
             "value": 600
           },
           {
-            "issue": 2026276,
+            "issue": 2026277,
             "value": 500
           },
           {
-            "issue": 2026277,
+            "issue": 2026278,
             "value": 400
           },
           {
-            "issue": 2026278,
+            "issue": 2026279,
             "value": 300
           },
           {
-            "issue": 2026279,
-            "value": 200
-          },
-          {
             "issue": 2026280,
-            "value": 140
+            "value": 240
           },
           {
             "issue": 2026281,
-            "value": 80
+            "value": 180
           },
           {
             "issue": 2026282,
-            "value": 20
+            "value": 120
           },
           {
             "issue": 2026283,
-            "value": -40
+            "value": 60
           },
           {
             "issue": 2026284,
-            "value": -100
+            "value": 0
           },
           {
             "issue": 2026285,
-            "value": -160
+            "value": -60
           },
           {
             "issue": 2026286,
-            "value": -220
+            "value": -120
           },
           {
             "issue": 2026287,
-            "value": -280
+            "value": -180
           },
           {
             "issue": 2026288,
-            "value": -340
+            "value": -240
           },
           {
             "issue": 2026289,
-            "value": -400
+            "value": -300
           },
           {
             "issue": 2026290,
-            "value": 10
+            "value": 110
           },
           {
             "issue": 2026291,
-            "value": -90
+            "value": 10
           },
           {
             "issue": 2026292,
-            "value": -190
+            "value": -90
           },
           {
             "issue": 2026293,
-            "value": -290
+            "value": -190
           },
           {
             "issue": 2026294,
-            "value": -390
+            "value": -290
           },
           {
             "issue": 2026295,
-            "value": -490
+            "value": -390
           },
           {
             "issue": 2026296,
-            "value": -590
+            "value": -490
           },
           {
             "issue": 2026297,
-            "value": -690
+            "value": -590
           },
           {
             "issue": 2026298,
-            "value": -790
+            "value": -690
           },
           {
             "issue": 2026299,
-            "value": -890
+            "value": -790
           },
           {
             "issue": 2026300,
-            "value": -990
+            "value": -890
           },
           {
             "issue": 2026301,
-            "value": -580
+            "value": -480
           },
           {
             "issue": 2026302,
-            "value": -680
+            "value": -580
           },
           {
             "issue": 2026303,
-            "value": -310
+            "value": -210
           },
           {
             "issue": 2026304,
-            "value": -410
+            "value": -310
           },
           {
             "issue": 2026305,
-            "value": -510
+            "value": -410
           },
           {
             "issue": 2026306,
-            "value": -610
+            "value": -510
           },
           {
             "issue": 2026307,
-            "value": -710
+            "value": -610
           },
           {
             "issue": 2026308,
-            "value": -340
+            "value": -240
           },
           {
             "issue": 2026309,
-            "value": -440
+            "value": -340
           },
           {
             "issue": 2026310,
-            "value": -540
+            "value": -440
           },
           {
             "issue": 2026311,
-            "value": -640
+            "value": -540
           },
           {
             "issue": 2026312,
-            "value": -740
+            "value": -640
           },
           {
             "issue": 2026313,
-            "value": -840
+            "value": -740
           },
           {
             "issue": 2026314,
-            "value": -940
+            "value": -840
           },
           {
             "issue": 2026315,
-            "value": -1040
+            "value": -940
           },
           {
             "issue": 2026316,
-            "value": -1140
+            "value": -1040
           },
           {
             "issue": 2026317,
-            "value": -770
+            "value": -670
           },
           {
             "issue": 2026318,
-            "value": -400
+            "value": -300
           },
           {
             "issue": 2026319,
-            "value": -30
+            "value": 70
           },
           {
             "issue": 2026320,
-            "value": -130
+            "value": -30
           },
           {
             "issue": 2026321,
-            "value": -230
+            "value": -130
           },
           {
             "issue": 2026322,
-            "value": -330
+            "value": -230
           },
           {
             "issue": 2026323,
-            "value": -430
+            "value": -330
           },
           {
             "issue": 2026324,
-            "value": -530
+            "value": -430
           },
           {
             "issue": 2026325,
-            "value": -630
+            "value": -530
           },
           {
             "issue": 2026326,
-            "value": -730
+            "value": -630
           },
           {
             "issue": 2026327,
-            "value": -830
+            "value": -730
           },
           {
             "issue": 2026328,
-            "value": -930
+            "value": -830
           },
           {
             "issue": 2026329,
-            "value": -1030
+            "value": -930
           },
           {
             "issue": 2026330,
-            "value": -620
+            "value": -520
           },
           {
             "issue": 2026331,
-            "value": -720
+            "value": -620
           },
           {
             "issue": 2026332,
-            "value": -820
+            "value": -720
+          },
+          {
+            "issue": 2026333,
+            "value": -350
           }
         ],
         "equity": [
           {
-            "issue": 2026272,
+            "issue": 2026273,
             "value": -100
           },
           {
-            "issue": 2026273,
+            "issue": 2026274,
             "value": -200
           },
           {
-            "issue": 2026274,
+            "issue": 2026275,
             "value": -300
           },
           {
-            "issue": 2026275,
+            "issue": 2026276,
             "value": -400
           },
           {
-            "issue": 2026276,
+            "issue": 2026277,
             "value": -500
           },
           {
-            "issue": 2026277,
+            "issue": 2026278,
             "value": -600
           },
           {
-            "issue": 2026278,
+            "issue": 2026279,
             "value": -700
           },
           {
-            "issue": 2026279,
-            "value": -800
-          },
-          {
             "issue": 2026280,
-            "value": -860
+            "value": -760
           },
           {
             "issue": 2026281,
-            "value": -920
+            "value": -820
           },
           {
             "issue": 2026282,
-            "value": -980
+            "value": -880
           },
           {
             "issue": 2026283,
-            "value": -1040
+            "value": -940
           },
           {
             "issue": 2026284,
-            "value": -1100
+            "value": -1000
           },
           {
             "issue": 2026285,
-            "value": -1160
+            "value": -1060
           },
           {
             "issue": 2026286,
-            "value": -1220
+            "value": -1120
           },
           {
             "issue": 2026287,
-            "value": -1280
+            "value": -1180
           },
           {
             "issue": 2026288,
-            "value": -1340
+            "value": -1240
           },
           {
             "issue": 2026289,
-            "value": -1400
+            "value": -1300
           },
           {
             "issue": 2026290,
-            "value": -990
+            "value": -890
           },
           {
             "issue": 2026291,
-            "value": -1090
+            "value": -990
           },
           {
             "issue": 2026292,
-            "value": -1190
+            "value": -1090
           },
           {
             "issue": 2026293,
-            "value": -1290
+            "value": -1190
           },
           {
             "issue": 2026294,
-            "value": -1390
+            "value": -1290
           },
           {
             "issue": 2026295,
-            "value": -1490
+            "value": -1390
           },
           {
             "issue": 2026296,
-            "value": -1590
+            "value": -1490
           },
           {
             "issue": 2026297,
-            "value": -1690
+            "value": -1590
           },
           {
             "issue": 2026298,
-            "value": -1790
+            "value": -1690
           },
           {
             "issue": 2026299,
-            "value": -1890
+            "value": -1790
           },
           {
             "issue": 2026300,
-            "value": -1990
+            "value": -1890
           },
           {
             "issue": 2026301,
-            "value": -1580
+            "value": -1480
           },
           {
             "issue": 2026302,
-            "value": -1680
+            "value": -1580
           },
           {
             "issue": 2026303,
-            "value": -1310
+            "value": -1210
           },
           {
             "issue": 2026304,
-            "value": -1410
+            "value": -1310
           },
           {
             "issue": 2026305,
-            "value": -1510
+            "value": -1410
           },
           {
             "issue": 2026306,
-            "value": -1610
+            "value": -1510
           },
           {
             "issue": 2026307,
-            "value": -1710
+            "value": -1610
           },
           {
             "issue": 2026308,
-            "value": -1340
+            "value": -1240
           },
           {
             "issue": 2026309,
-            "value": -1440
+            "value": -1340
           },
           {
             "issue": 2026310,
-            "value": -1540
+            "value": -1440
           },
           {
             "issue": 2026311,
-            "value": -1640
+            "value": -1540
           },
           {
             "issue": 2026312,
-            "value": -1740
+            "value": -1640
           },
           {
             "issue": 2026313,
-            "value": -1840
+            "value": -1740
           },
           {
             "issue": 2026314,
-            "value": -1940
+            "value": -1840
           },
           {
             "issue": 2026315,
-            "value": -2040
+            "value": -1940
           },
           {
             "issue": 2026316,
-            "value": -2140
+            "value": -2040
           },
           {
             "issue": 2026317,
-            "value": -1770
+            "value": -1670
           },
           {
             "issue": 2026318,
-            "value": -1400
+            "value": -1300
           },
           {
             "issue": 2026319,
-            "value": -1030
+            "value": -930
           },
           {
             "issue": 2026320,
-            "value": -1130
+            "value": -1030
           },
           {
             "issue": 2026321,
-            "value": -1230
+            "value": -1130
           },
           {
             "issue": 2026322,
-            "value": -1330
+            "value": -1230
           },
           {
             "issue": 2026323,
-            "value": -1430
+            "value": -1330
           },
           {
             "issue": 2026324,
-            "value": -1530
+            "value": -1430
           },
           {
             "issue": 2026325,
-            "value": -1630
+            "value": -1530
           },
           {
             "issue": 2026326,
-            "value": -1730
+            "value": -1630
           },
           {
             "issue": 2026327,
-            "value": -1830
+            "value": -1730
           },
           {
             "issue": 2026328,
-            "value": -1930
+            "value": -1830
           },
           {
             "issue": 2026329,
-            "value": -2030
+            "value": -1930
           },
           {
             "issue": 2026330,
-            "value": -1620
+            "value": -1520
           },
           {
             "issue": 2026331,
-            "value": -1720
+            "value": -1620
           },
           {
             "issue": 2026332,
-            "value": -1820
+            "value": -1720
+          },
+          {
+            "issue": 2026333,
+            "value": -1350
           }
         ],
         "drawdown": [
           {
-            "issue": 2026272,
+            "issue": 2026273,
             "value": 100
           },
           {
-            "issue": 2026273,
+            "issue": 2026274,
             "value": 200
           },
           {
-            "issue": 2026274,
+            "issue": 2026275,
             "value": 300
           },
           {
-            "issue": 2026275,
+            "issue": 2026276,
             "value": 400
           },
           {
-            "issue": 2026276,
+            "issue": 2026277,
             "value": 500
           },
           {
-            "issue": 2026277,
+            "issue": 2026278,
             "value": 600
           },
           {
-            "issue": 2026278,
+            "issue": 2026279,
             "value": 700
           },
           {
-            "issue": 2026279,
-            "value": 800
-          },
-          {
             "issue": 2026280,
-            "value": 860
+            "value": 760
           },
           {
             "issue": 2026281,
-            "value": 920
+            "value": 820
           },
           {
             "issue": 2026282,
-            "value": 980
+            "value": 880
           },
           {
             "issue": 2026283,
-            "value": 1040
+            "value": 940
           },
           {
             "issue": 2026284,
-            "value": 1100
+            "value": 1000
           },
           {
             "issue": 2026285,
-            "value": 1160
+            "value": 1060
           },
           {
             "issue": 2026286,
-            "value": 1220
+            "value": 1120
           },
           {
             "issue": 2026287,
-            "value": 1280
+            "value": 1180
           },
           {
             "issue": 2026288,
-            "value": 1340
+            "value": 1240
           },
           {
             "issue": 2026289,
-            "value": 1400
+            "value": 1300
           },
           {
             "issue": 2026290,
-            "value": 990
+            "value": 890
           },
           {
             "issue": 2026291,
-            "value": 1090
+            "value": 990
           },
           {
             "issue": 2026292,
-            "value": 1190
+            "value": 1090
           },
           {
             "issue": 2026293,
-            "value": 1290
+            "value": 1190
           },
           {
             "issue": 2026294,
-            "value": 1390
+            "value": 1290
           },
           {
             "issue": 2026295,
-            "value": 1490
+            "value": 1390
           },
           {
             "issue": 2026296,
-            "value": 1590
+            "value": 1490
           },
           {
             "issue": 2026297,
-            "value": 1690
+            "value": 1590
           },
           {
             "issue": 2026298,
-            "value": 1790
+            "value": 1690
           },
           {
             "issue": 2026299,
-            "value": 1890
+            "value": 1790
           },
           {
             "issue": 2026300,
-            "value": 1990
+            "value": 1890
           },
           {
             "issue": 2026301,
-            "value": 1580
+            "value": 1480
           },
           {
             "issue": 2026302,
-            "value": 1680
+            "value": 1580
           },
           {
             "issue": 2026303,
-            "value": 1310
+            "value": 1210
           },
           {
             "issue": 2026304,
-            "value": 1410
+            "value": 1310
           },
           {
             "issue": 2026305,
-            "value": 1510
+            "value": 1410
           },
           {
             "issue": 2026306,
-            "value": 1610
+            "value": 1510
           },
           {
             "issue": 2026307,
-            "value": 1710
+            "value": 1610
           },
           {
             "issue": 2026308,
-            "value": 1340
+            "value": 1240
           },
           {
             "issue": 2026309,
-            "value": 1440
+            "value": 1340
           },
           {
             "issue": 2026310,
-            "value": 1540
+            "value": 1440
           },
           {
             "issue": 2026311,
-            "value": 1640
+            "value": 1540
           },
           {
             "issue": 2026312,
-            "value": 1740
+            "value": 1640
           },
           {
             "issue": 2026313,
-            "value": 1840
+            "value": 1740
           },
           {
             "issue": 2026314,
-            "value": 1940
+            "value": 1840
           },
           {
             "issue": 2026315,
-            "value": 2040
+            "value": 1940
           },
           {
             "issue": 2026316,
-            "value": 2140
+            "value": 2040
           },
           {
             "issue": 2026317,
-            "value": 1770
+            "value": 1670
           },
           {
             "issue": 2026318,
-            "value": 1400
+            "value": 1300
           },
           {
             "issue": 2026319,
-            "value": 1030
+            "value": 930
           },
           {
             "issue": 2026320,
-            "value": 1130
+            "value": 1030
           },
           {
             "issue": 2026321,
-            "value": 1230
+            "value": 1130
           },
           {
             "issue": 2026322,
-            "value": 1330
+            "value": 1230
           },
           {
             "issue": 2026323,
-            "value": 1430
+            "value": 1330
           },
           {
             "issue": 2026324,
-            "value": 1530
+            "value": 1430
           },
           {
             "issue": 2026325,
-            "value": 1630
+            "value": 1530
           },
           {
             "issue": 2026326,
-            "value": 1730
+            "value": 1630
           },
           {
             "issue": 2026327,
-            "value": 1830
+            "value": 1730
           },
           {
             "issue": 2026328,
-            "value": 1930
+            "value": 1830
           },
           {
             "issue": 2026329,
-            "value": 2030
+            "value": 1930
           },
           {
             "issue": 2026330,
-            "value": 1620
+            "value": 1520
           },
           {
             "issue": 2026331,
-            "value": 1720
+            "value": 1620
           },
           {
             "issue": 2026332,
-            "value": 1820
+            "value": 1720
+          },
+          {
+            "issue": 2026333,
+            "value": 1350
           }
         ],
         "hitRate": [
           {
-            "issue": 2026272,
-            "value": 0
-          },
-          {
             "issue": 2026273,
             "value": 0
           },
@@ -2592,11 +2588,11 @@
           },
           {
             "issue": 2026290,
-            "value": 0.0526
+            "value": 0.0556
           },
           {
             "issue": 2026291,
-            "value": 0.05
+            "value": 0.0526
           },
           {
             "issue": 2026292,
@@ -2761,6 +2757,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.25
           }
         ]
       }
@@ -2769,521 +2769,517 @@
       "totalPeriods": 61,
       "betPeriods": 61,
       "totalStake": 5940,
-      "hitCount": 12,
-      "hitRate": 0.1967,
-      "hitRate10": 0.1,
+      "hitCount": 13,
+      "hitRate": 0.2131,
+      "hitRate10": 0.2,
       "hitRate20": 0.2,
       "hitRate30": 0.2333,
-      "cumulativeNet": -300,
-      "roi": -0.0505,
-      "avgPerPeriod": -4.918,
+      "cumulativeNet": 170,
+      "roi": 0.0286,
+      "avgPerPeriod": 2.7869,
       "maxConsecutiveMiss": 12,
-      "currentConsecutiveMiss": 2,
+      "currentConsecutiveMiss": 0,
       "maxDrawdown": 1120,
       "maxDrawdownRate": 0.1886,
-      "currentDrawdown": 790,
-      "finalBankroll": 700,
-      "peakBankroll": 1490,
-      "profitPeriodRatio": 0.1967,
-      "netToDrawdown": -0.2679,
+      "currentDrawdown": 420,
+      "finalBankroll": 1170,
+      "peakBankroll": 1590,
+      "profitPeriodRatio": 0.2131,
+      "netToDrawdown": 0.1518,
       "series": {
         "bankroll": [
           {
-            "issue": 2026272,
-            "value": 900
-          },
-          {
             "issue": 2026273,
-            "value": 1270
+            "value": 1370
           },
           {
             "issue": 2026274,
-            "value": 1170
+            "value": 1270
           },
           {
             "issue": 2026275,
-            "value": 1070
+            "value": 1170
           },
           {
             "issue": 2026276,
-            "value": 970
+            "value": 1070
           },
           {
             "issue": 2026277,
-            "value": 870
+            "value": 970
           },
           {
             "issue": 2026278,
-            "value": 770
+            "value": 870
           },
           {
             "issue": 2026279,
-            "value": 1140
+            "value": 1240
           },
           {
             "issue": 2026280,
-            "value": 1040
+            "value": 1140
           },
           {
             "issue": 2026281,
-            "value": 940
+            "value": 1040
           },
           {
             "issue": 2026282,
-            "value": 840
+            "value": 940
           },
           {
             "issue": 2026283,
-            "value": 740
+            "value": 840
           },
           {
             "issue": 2026284,
-            "value": 1110
+            "value": 1210
           },
           {
             "issue": 2026285,
-            "value": 1010
+            "value": 1110
           },
           {
             "issue": 2026286,
-            "value": 1380
+            "value": 1480
           },
           {
             "issue": 2026287,
-            "value": 1280
+            "value": 1380
           },
           {
             "issue": 2026288,
-            "value": 1180
+            "value": 1280
           },
           {
             "issue": 2026289,
-            "value": 1080
-          },
-          {
-            "issue": 2026290,
-            "value": 1450
-          },
-          {
-            "issue": 2026291,
-            "value": 1350
-          },
-          {
-            "issue": 2026292,
-            "value": 1250
-          },
-          {
-            "issue": 2026293,
-            "value": 1150
-          },
-          {
-            "issue": 2026294,
-            "value": 1050
-          },
-          {
-            "issue": 2026295,
-            "value": 950
-          },
-          {
-            "issue": 2026296,
-            "value": 850
-          },
-          {
-            "issue": 2026297,
-            "value": 750
-          },
-          {
-            "issue": 2026298,
-            "value": 650
-          },
-          {
-            "issue": 2026299,
-            "value": 550
-          },
-          {
-            "issue": 2026300,
-            "value": 450
-          },
-          {
-            "issue": 2026301,
-            "value": 390
-          },
-          {
-            "issue": 2026302,
-            "value": 330
-          },
-          {
-            "issue": 2026303,
-            "value": 740
-          },
-          {
-            "issue": 2026304,
-            "value": 640
-          },
-          {
-            "issue": 2026305,
-            "value": 540
-          },
-          {
-            "issue": 2026306,
-            "value": 910
-          },
-          {
-            "issue": 2026307,
-            "value": 810
-          },
-          {
-            "issue": 2026308,
             "value": 1180
           },
           {
-            "issue": 2026309,
-            "value": 1080
+            "issue": 2026290,
+            "value": 1550
           },
           {
-            "issue": 2026310,
-            "value": 980
+            "issue": 2026291,
+            "value": 1450
           },
           {
-            "issue": 2026311,
-            "value": 880
+            "issue": 2026292,
+            "value": 1350
           },
           {
-            "issue": 2026312,
-            "value": 780
+            "issue": 2026293,
+            "value": 1250
           },
           {
-            "issue": 2026313,
+            "issue": 2026294,
             "value": 1150
           },
           {
-            "issue": 2026314,
+            "issue": 2026295,
             "value": 1050
           },
           {
-            "issue": 2026315,
-            "value": 1420
+            "issue": 2026296,
+            "value": 950
           },
           {
-            "issue": 2026316,
-            "value": 1320
+            "issue": 2026297,
+            "value": 850
           },
           {
-            "issue": 2026317,
-            "value": 1220
+            "issue": 2026298,
+            "value": 750
           },
           {
-            "issue": 2026318,
-            "value": 1120
+            "issue": 2026299,
+            "value": 650
           },
           {
-            "issue": 2026319,
-            "value": 1490
+            "issue": 2026300,
+            "value": 550
           },
           {
-            "issue": 2026320,
-            "value": 1390
-          },
-          {
-            "issue": 2026321,
-            "value": 1290
-          },
-          {
-            "issue": 2026322,
-            "value": 1190
-          },
-          {
-            "issue": 2026323,
-            "value": 1090
-          },
-          {
-            "issue": 2026324,
-            "value": 990
-          },
-          {
-            "issue": 2026325,
-            "value": 890
-          },
-          {
-            "issue": 2026326,
-            "value": 790
-          },
-          {
-            "issue": 2026327,
-            "value": 690
-          },
-          {
-            "issue": 2026328,
-            "value": 590
-          },
-          {
-            "issue": 2026329,
+            "issue": 2026301,
             "value": 490
           },
           {
+            "issue": 2026302,
+            "value": 430
+          },
+          {
+            "issue": 2026303,
+            "value": 840
+          },
+          {
+            "issue": 2026304,
+            "value": 740
+          },
+          {
+            "issue": 2026305,
+            "value": 640
+          },
+          {
+            "issue": 2026306,
+            "value": 1010
+          },
+          {
+            "issue": 2026307,
+            "value": 910
+          },
+          {
+            "issue": 2026308,
+            "value": 1280
+          },
+          {
+            "issue": 2026309,
+            "value": 1180
+          },
+          {
+            "issue": 2026310,
+            "value": 1080
+          },
+          {
+            "issue": 2026311,
+            "value": 980
+          },
+          {
+            "issue": 2026312,
+            "value": 880
+          },
+          {
+            "issue": 2026313,
+            "value": 1250
+          },
+          {
+            "issue": 2026314,
+            "value": 1150
+          },
+          {
+            "issue": 2026315,
+            "value": 1520
+          },
+          {
+            "issue": 2026316,
+            "value": 1420
+          },
+          {
+            "issue": 2026317,
+            "value": 1320
+          },
+          {
+            "issue": 2026318,
+            "value": 1220
+          },
+          {
+            "issue": 2026319,
+            "value": 1590
+          },
+          {
+            "issue": 2026320,
+            "value": 1490
+          },
+          {
+            "issue": 2026321,
+            "value": 1390
+          },
+          {
+            "issue": 2026322,
+            "value": 1290
+          },
+          {
+            "issue": 2026323,
+            "value": 1190
+          },
+          {
+            "issue": 2026324,
+            "value": 1090
+          },
+          {
+            "issue": 2026325,
+            "value": 990
+          },
+          {
+            "issue": 2026326,
+            "value": 890
+          },
+          {
+            "issue": 2026327,
+            "value": 790
+          },
+          {
+            "issue": 2026328,
+            "value": 690
+          },
+          {
+            "issue": 2026329,
+            "value": 590
+          },
+          {
             "issue": 2026330,
-            "value": 900
+            "value": 1000
           },
           {
             "issue": 2026331,
-            "value": 800
+            "value": 900
           },
           {
             "issue": 2026332,
-            "value": 700
+            "value": 800
+          },
+          {
+            "issue": 2026333,
+            "value": 1170
           }
         ],
         "equity": [
           {
-            "issue": 2026272,
-            "value": -100
-          },
-          {
             "issue": 2026273,
-            "value": 270
+            "value": 370
           },
           {
             "issue": 2026274,
-            "value": 170
+            "value": 270
           },
           {
             "issue": 2026275,
-            "value": 70
+            "value": 170
           },
           {
             "issue": 2026276,
-            "value": -30
+            "value": 70
           },
           {
             "issue": 2026277,
-            "value": -130
+            "value": -30
           },
           {
             "issue": 2026278,
-            "value": -230
+            "value": -130
           },
           {
             "issue": 2026279,
-            "value": 140
+            "value": 240
           },
           {
             "issue": 2026280,
-            "value": 40
+            "value": 140
           },
           {
             "issue": 2026281,
-            "value": -60
+            "value": 40
           },
           {
             "issue": 2026282,
-            "value": -160
+            "value": -60
           },
           {
             "issue": 2026283,
-            "value": -260
+            "value": -160
           },
           {
             "issue": 2026284,
-            "value": 110
+            "value": 210
           },
           {
             "issue": 2026285,
-            "value": 10
+            "value": 110
           },
           {
             "issue": 2026286,
-            "value": 380
+            "value": 480
           },
           {
             "issue": 2026287,
-            "value": 280
+            "value": 380
           },
           {
             "issue": 2026288,
-            "value": 180
+            "value": 280
           },
           {
             "issue": 2026289,
-            "value": 80
-          },
-          {
-            "issue": 2026290,
-            "value": 450
-          },
-          {
-            "issue": 2026291,
-            "value": 350
-          },
-          {
-            "issue": 2026292,
-            "value": 250
-          },
-          {
-            "issue": 2026293,
-            "value": 150
-          },
-          {
-            "issue": 2026294,
-            "value": 50
-          },
-          {
-            "issue": 2026295,
-            "value": -50
-          },
-          {
-            "issue": 2026296,
-            "value": -150
-          },
-          {
-            "issue": 2026297,
-            "value": -250
-          },
-          {
-            "issue": 2026298,
-            "value": -350
-          },
-          {
-            "issue": 2026299,
-            "value": -450
-          },
-          {
-            "issue": 2026300,
-            "value": -550
-          },
-          {
-            "issue": 2026301,
-            "value": -610
-          },
-          {
-            "issue": 2026302,
-            "value": -670
-          },
-          {
-            "issue": 2026303,
-            "value": -260
-          },
-          {
-            "issue": 2026304,
-            "value": -360
-          },
-          {
-            "issue": 2026305,
-            "value": -460
-          },
-          {
-            "issue": 2026306,
-            "value": -90
-          },
-          {
-            "issue": 2026307,
-            "value": -190
-          },
-          {
-            "issue": 2026308,
             "value": 180
           },
           {
-            "issue": 2026309,
-            "value": 80
+            "issue": 2026290,
+            "value": 550
           },
           {
-            "issue": 2026310,
-            "value": -20
+            "issue": 2026291,
+            "value": 450
           },
           {
-            "issue": 2026311,
-            "value": -120
+            "issue": 2026292,
+            "value": 350
           },
           {
-            "issue": 2026312,
-            "value": -220
+            "issue": 2026293,
+            "value": 250
           },
           {
-            "issue": 2026313,
+            "issue": 2026294,
             "value": 150
           },
           {
-            "issue": 2026314,
+            "issue": 2026295,
             "value": 50
           },
           {
-            "issue": 2026315,
-            "value": 420
+            "issue": 2026296,
+            "value": -50
           },
           {
-            "issue": 2026316,
-            "value": 320
+            "issue": 2026297,
+            "value": -150
           },
           {
-            "issue": 2026317,
-            "value": 220
+            "issue": 2026298,
+            "value": -250
           },
           {
-            "issue": 2026318,
-            "value": 120
+            "issue": 2026299,
+            "value": -350
           },
           {
-            "issue": 2026319,
-            "value": 490
+            "issue": 2026300,
+            "value": -450
           },
           {
-            "issue": 2026320,
-            "value": 390
-          },
-          {
-            "issue": 2026321,
-            "value": 290
-          },
-          {
-            "issue": 2026322,
-            "value": 190
-          },
-          {
-            "issue": 2026323,
-            "value": 90
-          },
-          {
-            "issue": 2026324,
-            "value": -10
-          },
-          {
-            "issue": 2026325,
-            "value": -110
-          },
-          {
-            "issue": 2026326,
-            "value": -210
-          },
-          {
-            "issue": 2026327,
-            "value": -310
-          },
-          {
-            "issue": 2026328,
-            "value": -410
-          },
-          {
-            "issue": 2026329,
+            "issue": 2026301,
             "value": -510
           },
           {
+            "issue": 2026302,
+            "value": -570
+          },
+          {
+            "issue": 2026303,
+            "value": -160
+          },
+          {
+            "issue": 2026304,
+            "value": -260
+          },
+          {
+            "issue": 2026305,
+            "value": -360
+          },
+          {
+            "issue": 2026306,
+            "value": 10
+          },
+          {
+            "issue": 2026307,
+            "value": -90
+          },
+          {
+            "issue": 2026308,
+            "value": 280
+          },
+          {
+            "issue": 2026309,
+            "value": 180
+          },
+          {
+            "issue": 2026310,
+            "value": 80
+          },
+          {
+            "issue": 2026311,
+            "value": -20
+          },
+          {
+            "issue": 2026312,
+            "value": -120
+          },
+          {
+            "issue": 2026313,
+            "value": 250
+          },
+          {
+            "issue": 2026314,
+            "value": 150
+          },
+          {
+            "issue": 2026315,
+            "value": 520
+          },
+          {
+            "issue": 2026316,
+            "value": 420
+          },
+          {
+            "issue": 2026317,
+            "value": 320
+          },
+          {
+            "issue": 2026318,
+            "value": 220
+          },
+          {
+            "issue": 2026319,
+            "value": 590
+          },
+          {
+            "issue": 2026320,
+            "value": 490
+          },
+          {
+            "issue": 2026321,
+            "value": 390
+          },
+          {
+            "issue": 2026322,
+            "value": 290
+          },
+          {
+            "issue": 2026323,
+            "value": 190
+          },
+          {
+            "issue": 2026324,
+            "value": 90
+          },
+          {
+            "issue": 2026325,
+            "value": -10
+          },
+          {
+            "issue": 2026326,
+            "value": -110
+          },
+          {
+            "issue": 2026327,
+            "value": -210
+          },
+          {
+            "issue": 2026328,
+            "value": -310
+          },
+          {
+            "issue": 2026329,
+            "value": -410
+          },
+          {
             "issue": 2026330,
-            "value": -100
+            "value": 0
           },
           {
             "issue": 2026331,
-            "value": -200
+            "value": -100
           },
           {
             "issue": 2026332,
-            "value": -300
+            "value": -200
+          },
+          {
+            "issue": 2026333,
+            "value": 170
           }
         ],
         "drawdown": [
-          {
-            "issue": 2026272,
-            "value": 100
-          },
           {
             "issue": 2026273,
             "value": 0
@@ -3523,88 +3519,88 @@
           {
             "issue": 2026332,
             "value": 790
+          },
+          {
+            "issue": 2026333,
+            "value": 420
           }
         ],
         "hitRate": [
           {
-            "issue": 2026272,
-            "value": 0
-          },
-          {
             "issue": 2026273,
-            "value": 0.5
+            "value": 1
           },
           {
             "issue": 2026274,
-            "value": 0.3333
+            "value": 0.5
           },
           {
             "issue": 2026275,
-            "value": 0.25
+            "value": 0.3333
           },
           {
             "issue": 2026276,
-            "value": 0.2
+            "value": 0.25
           },
           {
             "issue": 2026277,
-            "value": 0.1667
-          },
-          {
-            "issue": 2026278,
-            "value": 0.1429
-          },
-          {
-            "issue": 2026279,
-            "value": 0.25
-          },
-          {
-            "issue": 2026280,
-            "value": 0.2222
-          },
-          {
-            "issue": 2026281,
             "value": 0.2
           },
           {
-            "issue": 2026282,
-            "value": 0.1818
-          },
-          {
-            "issue": 2026283,
+            "issue": 2026278,
             "value": 0.1667
           },
           {
-            "issue": 2026284,
-            "value": 0.2308
+            "issue": 2026279,
+            "value": 0.2857
           },
           {
-            "issue": 2026285,
-            "value": 0.2143
-          },
-          {
-            "issue": 2026286,
-            "value": 0.2667
-          },
-          {
-            "issue": 2026287,
+            "issue": 2026280,
             "value": 0.25
           },
           {
-            "issue": 2026288,
-            "value": 0.2353
-          },
-          {
-            "issue": 2026289,
+            "issue": 2026281,
             "value": 0.2222
           },
           {
+            "issue": 2026282,
+            "value": 0.2
+          },
+          {
+            "issue": 2026283,
+            "value": 0.1818
+          },
+          {
+            "issue": 2026284,
+            "value": 0.25
+          },
+          {
+            "issue": 2026285,
+            "value": 0.2308
+          },
+          {
+            "issue": 2026286,
+            "value": 0.2857
+          },
+          {
+            "issue": 2026287,
+            "value": 0.2667
+          },
+          {
+            "issue": 2026288,
+            "value": 0.25
+          },
+          {
+            "issue": 2026289,
+            "value": 0.2353
+          },
+          {
             "issue": 2026290,
-            "value": 0.2632
+            "value": 0.2778
           },
           {
             "issue": 2026291,
-            "value": 0.25
+            "value": 0.2632
           },
           {
             "issue": 2026292,
@@ -3769,6 +3765,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -3781,26 +3781,26 @@
       "strategyId": "H12",
       "name": "天罗模式 Top12",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 35370,
-        "hitCount": 90,
-        "hitRate": 0.298,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 35490,
+        "hitCount": 91,
+        "hitRate": 0.3003,
         "hitRate10": 0.3,
         "hitRate20": 0.3,
         "hitRate30": 0.3,
-        "cumulativeNet": 6930,
-        "roi": 0.1959,
-        "avgPerPeriod": 22.947,
+        "cumulativeNet": 7280,
+        "roi": 0.2051,
+        "avgPerPeriod": 24.0264,
         "maxConsecutiveMiss": 10,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1270,
-        "maxDrawdownRate": 0.0359,
-        "currentDrawdown": 230,
-        "finalBankroll": 7930,
-        "peakBankroll": 8160,
-        "profitPeriodRatio": 0.298,
-        "netToDrawdown": 5.4567,
+        "maxDrawdownRate": 0.0358,
+        "currentDrawdown": 0,
+        "finalBankroll": 8280,
+        "peakBankroll": 8280,
+        "profitPeriodRatio": 0.3003,
+        "netToDrawdown": 5.7323,
         "series": {
           "bankroll": [
             {
@@ -5010,6 +5010,10 @@
             {
               "issue": 2026332,
               "value": 7930
+            },
+            {
+              "issue": 2026333,
+              "value": 8280
             }
           ],
           "equity": [
@@ -6220,6 +6224,10 @@
             {
               "issue": 2026332,
               "value": 6930
+            },
+            {
+              "issue": 2026333,
+              "value": 7280
             }
           ],
           "drawdown": [
@@ -7430,6 +7438,10 @@
             {
               "issue": 2026332,
               "value": 230
+            },
+            {
+              "issue": 2026333,
+              "value": 0
             }
           ],
           "hitRate": [
@@ -8640,6 +8652,10 @@
             {
               "issue": 2026332,
               "value": 0.3
+            },
+            {
+              "issue": 2026333,
+              "value": 0.3
             }
           ]
         }
@@ -8654,26 +8670,26 @@
       "strategyId": "H8",
       "name": "精简方案 Top8",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 23920,
-        "hitCount": 65,
-        "hitRate": 0.2152,
-        "hitRate10": 0.1,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 24000,
+        "hitCount": 66,
+        "hitRate": 0.2178,
+        "hitRate10": 0.2,
+        "hitRate20": 0.2,
         "hitRate30": 0.1667,
-        "cumulativeNet": 6630,
-        "roi": 0.2772,
-        "avgPerPeriod": 21.9536,
+        "cumulativeNet": 7020,
+        "roi": 0.2925,
+        "avgPerPeriod": 23.1683,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1220,
-        "maxDrawdownRate": 0.051,
-        "currentDrawdown": 930,
-        "finalBankroll": 7630,
+        "maxDrawdownRate": 0.0508,
+        "currentDrawdown": 540,
+        "finalBankroll": 8020,
         "peakBankroll": 8560,
-        "profitPeriodRatio": 0.2152,
-        "netToDrawdown": 5.4344,
+        "profitPeriodRatio": 0.2178,
+        "netToDrawdown": 5.7541,
         "series": {
           "bankroll": [
             {
@@ -9883,6 +9899,10 @@
             {
               "issue": 2026332,
               "value": 7630
+            },
+            {
+              "issue": 2026333,
+              "value": 8020
             }
           ],
           "equity": [
@@ -11093,6 +11113,10 @@
             {
               "issue": 2026332,
               "value": 6630
+            },
+            {
+              "issue": 2026333,
+              "value": 7020
             }
           ],
           "drawdown": [
@@ -12303,6 +12327,10 @@
             {
               "issue": 2026332,
               "value": 930
+            },
+            {
+              "issue": 2026333,
+              "value": 540
             }
           ],
           "hitRate": [
@@ -13513,6 +13541,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -13525,26 +13557,26 @@
       "strategyId": "H5",
       "name": "精简方案 Top5",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 15100,
-        "hitCount": 46,
-        "hitRate": 0.1523,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 15150,
+        "hitCount": 47,
+        "hitRate": 0.1551,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 6520,
-        "roi": 0.4318,
-        "avgPerPeriod": 21.5894,
+        "cumulativeNet": 6940,
+        "roi": 0.4581,
+        "avgPerPeriod": 22.9043,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 850,
-        "maxDrawdownRate": 0.0563,
-        "currentDrawdown": 380,
-        "finalBankroll": 7520,
-        "peakBankroll": 7900,
-        "profitPeriodRatio": 0.1523,
-        "netToDrawdown": 7.6706,
+        "maxDrawdownRate": 0.0561,
+        "currentDrawdown": 0,
+        "finalBankroll": 7940,
+        "peakBankroll": 7940,
+        "profitPeriodRatio": 0.1551,
+        "netToDrawdown": 8.1647,
         "series": {
           "bankroll": [
             {
@@ -14754,6 +14786,10 @@
             {
               "issue": 2026332,
               "value": 7520
+            },
+            {
+              "issue": 2026333,
+              "value": 7940
             }
           ],
           "equity": [
@@ -15964,6 +16000,10 @@
             {
               "issue": 2026332,
               "value": 6520
+            },
+            {
+              "issue": 2026333,
+              "value": 6940
             }
           ],
           "drawdown": [
@@ -17174,6 +17214,10 @@
             {
               "issue": 2026332,
               "value": 380
+            },
+            {
+              "issue": 2026333,
+              "value": 0
             }
           ],
           "hitRate": [
@@ -18384,6 +18428,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -18399,26 +18447,26 @@
       "strategyId": "E",
       "name": "四生肖候选池→10码",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 29720,
-        "hitCount": 77,
-        "hitRate": 0.255,
-        "hitRate10": 0.1,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 29820,
+        "hitCount": 78,
+        "hitRate": 0.2574,
+        "hitRate10": 0.2,
+        "hitRate20": 0.2,
         "hitRate30": 0.1667,
-        "cumulativeNet": 6470,
-        "roi": 0.2177,
-        "avgPerPeriod": 21.4238,
+        "cumulativeNet": 6840,
+        "roi": 0.2294,
+        "avgPerPeriod": 22.5743,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1900,
-        "maxDrawdownRate": 0.0639,
-        "currentDrawdown": 1690,
-        "finalBankroll": 7470,
+        "maxDrawdownRate": 0.0637,
+        "currentDrawdown": 1320,
+        "finalBankroll": 7840,
         "peakBankroll": 9160,
-        "profitPeriodRatio": 0.255,
-        "netToDrawdown": 3.4053,
+        "profitPeriodRatio": 0.2574,
+        "netToDrawdown": 3.6,
         "series": {
           "bankroll": [
             {
@@ -19628,6 +19676,10 @@
             {
               "issue": 2026332,
               "value": 7470
+            },
+            {
+              "issue": 2026333,
+              "value": 7840
             }
           ],
           "equity": [
@@ -20838,6 +20890,10 @@
             {
               "issue": 2026332,
               "value": 6470
+            },
+            {
+              "issue": 2026333,
+              "value": 6840
             }
           ],
           "drawdown": [
@@ -22048,6 +22104,10 @@
             {
               "issue": 2026332,
               "value": 1690
+            },
+            {
+              "issue": 2026333,
+              "value": 1320
             }
           ],
           "hitRate": [
@@ -23258,6 +23318,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -23270,26 +23334,26 @@
       "strategyId": "H11",
       "name": "天罗候选 Top11",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 33100,
-        "hitCount": 84,
-        "hitRate": 0.2781,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 33210,
+        "hitCount": 85,
+        "hitRate": 0.2805,
         "hitRate10": 0.2,
         "hitRate20": 0.25,
         "hitRate30": 0.2667,
-        "cumulativeNet": 6380,
-        "roi": 0.1927,
-        "avgPerPeriod": 21.1258,
+        "cumulativeNet": 6740,
+        "roi": 0.203,
+        "avgPerPeriod": 22.2442,
         "maxConsecutiveMiss": 10,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1160,
-        "maxDrawdownRate": 0.035,
-        "currentDrawdown": 520,
-        "finalBankroll": 7380,
+        "maxDrawdownRate": 0.0349,
+        "currentDrawdown": 160,
+        "finalBankroll": 7740,
         "peakBankroll": 7900,
-        "profitPeriodRatio": 0.2781,
-        "netToDrawdown": 5.5,
+        "profitPeriodRatio": 0.2805,
+        "netToDrawdown": 5.8103,
         "series": {
           "bankroll": [
             {
@@ -24499,6 +24563,10 @@
             {
               "issue": 2026332,
               "value": 7380
+            },
+            {
+              "issue": 2026333,
+              "value": 7740
             }
           ],
           "equity": [
@@ -25709,6 +25777,10 @@
             {
               "issue": 2026332,
               "value": 6380
+            },
+            {
+              "issue": 2026333,
+              "value": 6740
             }
           ],
           "drawdown": [
@@ -26919,6 +26991,10 @@
             {
               "issue": 2026332,
               "value": 520
+            },
+            {
+              "issue": 2026333,
+              "value": 160
             }
           ],
           "hitRate": [
@@ -28129,6 +28205,10 @@
             {
               "issue": 2026332,
               "value": 0.25
+            },
+            {
+              "issue": 2026333,
+              "value": 0.25
             }
           ]
         }
@@ -28141,26 +28221,26 @@
       "strategyId": "H6",
       "name": "精简方案 Top6",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 18120,
-        "hitCount": 52,
-        "hitRate": 0.1722,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 18180,
+        "hitCount": 53,
+        "hitRate": 0.1749,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 6320,
-        "roi": 0.3488,
-        "avgPerPeriod": 20.9272,
+        "cumulativeNet": 6730,
+        "roi": 0.3702,
+        "avgPerPeriod": 22.2112,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1020,
-        "maxDrawdownRate": 0.0563,
-        "currentDrawdown": 720,
-        "finalBankroll": 7320,
+        "maxDrawdownRate": 0.0561,
+        "currentDrawdown": 310,
+        "finalBankroll": 7730,
         "peakBankroll": 8040,
-        "profitPeriodRatio": 0.1722,
-        "netToDrawdown": 6.1961,
+        "profitPeriodRatio": 0.1749,
+        "netToDrawdown": 6.598,
         "series": {
           "bankroll": [
             {
@@ -29370,6 +29450,10 @@
             {
               "issue": 2026332,
               "value": 7320
+            },
+            {
+              "issue": 2026333,
+              "value": 7730
             }
           ],
           "equity": [
@@ -30580,6 +30664,10 @@
             {
               "issue": 2026332,
               "value": 6320
+            },
+            {
+              "issue": 2026333,
+              "value": 6730
             }
           ],
           "drawdown": [
@@ -31790,6 +31878,10 @@
             {
               "issue": 2026332,
               "value": 720
+            },
+            {
+              "issue": 2026333,
+              "value": 310
             }
           ],
           "hitRate": [
@@ -33000,6 +33092,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -33012,26 +33108,26 @@
       "strategyId": "H9",
       "name": "精简方案 Top9",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 26820,
-        "hitCount": 70,
-        "hitRate": 0.2318,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 26910,
+        "hitCount": 71,
+        "hitRate": 0.2343,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2,
-        "cumulativeNet": 6080,
-        "roi": 0.2267,
-        "avgPerPeriod": 20.1325,
+        "cumulativeNet": 6460,
+        "roi": 0.2401,
+        "avgPerPeriod": 21.3201,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1320,
-        "maxDrawdownRate": 0.0492,
-        "currentDrawdown": 840,
-        "finalBankroll": 7080,
+        "maxDrawdownRate": 0.0491,
+        "currentDrawdown": 460,
+        "finalBankroll": 7460,
         "peakBankroll": 7920,
-        "profitPeriodRatio": 0.2318,
-        "netToDrawdown": 4.6061,
+        "profitPeriodRatio": 0.2343,
+        "netToDrawdown": 4.8939,
         "series": {
           "bankroll": [
             {
@@ -34241,6 +34337,10 @@
             {
               "issue": 2026332,
               "value": 7080
+            },
+            {
+              "issue": 2026333,
+              "value": 7460
             }
           ],
           "equity": [
@@ -35451,6 +35551,10 @@
             {
               "issue": 2026332,
               "value": 6080
+            },
+            {
+              "issue": 2026333,
+              "value": 6460
             }
           ],
           "drawdown": [
@@ -36661,6 +36765,10 @@
             {
               "issue": 2026332,
               "value": 840
+            },
+            {
+              "issue": 2026333,
+              "value": 460
             }
           ],
           "hitRate": [
@@ -37871,6 +37979,10 @@
             {
               "issue": 2026332,
               "value": 0.2
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -37883,26 +37995,26 @@
       "strategyId": "I",
       "name": "慧算候选（对照）",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 29410,
-        "hitCount": 75,
-        "hitRate": 0.2483,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 29510,
+        "hitCount": 76,
+        "hitRate": 0.2508,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2333,
-        "cumulativeNet": 5870,
-        "roi": 0.1996,
-        "avgPerPeriod": 19.4371,
+        "cumulativeNet": 6240,
+        "roi": 0.2115,
+        "avgPerPeriod": 20.5941,
         "maxConsecutiveMiss": 13,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1210,
-        "maxDrawdownRate": 0.0411,
-        "currentDrawdown": 790,
-        "finalBankroll": 6870,
+        "maxDrawdownRate": 0.041,
+        "currentDrawdown": 420,
+        "finalBankroll": 7240,
         "peakBankroll": 7660,
-        "profitPeriodRatio": 0.2483,
-        "netToDrawdown": 4.8512,
+        "profitPeriodRatio": 0.2508,
+        "netToDrawdown": 5.157,
         "series": {
           "bankroll": [
             {
@@ -39112,6 +39224,10 @@
             {
               "issue": 2026332,
               "value": 6870
+            },
+            {
+              "issue": 2026333,
+              "value": 7240
             }
           ],
           "equity": [
@@ -40322,6 +40438,10 @@
             {
               "issue": 2026332,
               "value": 5870
+            },
+            {
+              "issue": 2026333,
+              "value": 6240
             }
           ],
           "drawdown": [
@@ -41532,6 +41652,10 @@
             {
               "issue": 2026332,
               "value": 790
+            },
+            {
+              "issue": 2026333,
+              "value": 420
             }
           ],
           "hitRate": [
@@ -42742,6 +42866,10 @@
             {
               "issue": 2026332,
               "value": 0.2
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -42754,26 +42882,26 @@
       "strategyId": "H7",
       "name": "精简方案 Top7",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 20970,
-        "hitCount": 57,
-        "hitRate": 0.1887,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 21040,
+        "hitCount": 58,
+        "hitRate": 0.1914,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 5820,
-        "roi": 0.2775,
-        "avgPerPeriod": 19.2715,
+        "cumulativeNet": 6220,
+        "roi": 0.2956,
+        "avgPerPeriod": 20.5281,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1490,
-        "maxDrawdownRate": 0.0711,
-        "currentDrawdown": 1220,
-        "finalBankroll": 6820,
+        "maxDrawdownRate": 0.0708,
+        "currentDrawdown": 820,
+        "finalBankroll": 7220,
         "peakBankroll": 8040,
-        "profitPeriodRatio": 0.1887,
-        "netToDrawdown": 3.906,
+        "profitPeriodRatio": 0.1914,
+        "netToDrawdown": 4.1745,
         "series": {
           "bankroll": [
             {
@@ -43983,6 +44111,10 @@
             {
               "issue": 2026332,
               "value": 6820
+            },
+            {
+              "issue": 2026333,
+              "value": 7220
             }
           ],
           "equity": [
@@ -45193,6 +45325,10 @@
             {
               "issue": 2026332,
               "value": 5820
+            },
+            {
+              "issue": 2026333,
+              "value": 6220
             }
           ],
           "drawdown": [
@@ -46403,6 +46539,10 @@
             {
               "issue": 2026332,
               "value": 1220
+            },
+            {
+              "issue": 2026333,
+              "value": 820
             }
           ],
           "hitRate": [
@@ -47613,6 +47753,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -47625,26 +47769,26 @@
       "strategyId": "D",
       "name": "诸葛策略 · 三才定码 Top10",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 30000,
-        "hitCount": 76,
-        "hitRate": 0.2517,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 30100,
+        "hitCount": 77,
+        "hitRate": 0.2541,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2333,
-        "cumulativeNet": 5720,
-        "roi": 0.1907,
-        "avgPerPeriod": 18.9404,
+        "cumulativeNet": 6090,
+        "roi": 0.2023,
+        "avgPerPeriod": 20.099,
         "maxConsecutiveMiss": 12,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1130,
-        "maxDrawdownRate": 0.0377,
-        "currentDrawdown": 790,
-        "finalBankroll": 6720,
+        "maxDrawdownRate": 0.0375,
+        "currentDrawdown": 420,
+        "finalBankroll": 7090,
         "peakBankroll": 7510,
-        "profitPeriodRatio": 0.2517,
-        "netToDrawdown": 5.0619,
+        "profitPeriodRatio": 0.2541,
+        "netToDrawdown": 5.3894,
         "series": {
           "bankroll": [
             {
@@ -48854,6 +48998,10 @@
             {
               "issue": 2026332,
               "value": 6720
+            },
+            {
+              "issue": 2026333,
+              "value": 7090
             }
           ],
           "equity": [
@@ -50064,6 +50212,10 @@
             {
               "issue": 2026332,
               "value": 5720
+            },
+            {
+              "issue": 2026333,
+              "value": 6090
             }
           ],
           "drawdown": [
@@ -51274,6 +51426,10 @@
             {
               "issue": 2026332,
               "value": 790
+            },
+            {
+              "issue": 2026333,
+              "value": 420
             }
           ],
           "hitRate": [
@@ -52483,6 +52639,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.2
+            },
+            {
+              "issue": 2026333,
               "value": 0.2
             }
           ]
@@ -52498,26 +52658,26 @@
       "strategyId": "H10",
       "name": "诸葛策略 · 三才定码 Top10",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 30000,
-        "hitCount": 76,
-        "hitRate": 0.2517,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 30100,
+        "hitCount": 77,
+        "hitRate": 0.2541,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2333,
-        "cumulativeNet": 5720,
-        "roi": 0.1907,
-        "avgPerPeriod": 18.9404,
+        "cumulativeNet": 6090,
+        "roi": 0.2023,
+        "avgPerPeriod": 20.099,
         "maxConsecutiveMiss": 12,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1130,
-        "maxDrawdownRate": 0.0377,
-        "currentDrawdown": 790,
-        "finalBankroll": 6720,
+        "maxDrawdownRate": 0.0375,
+        "currentDrawdown": 420,
+        "finalBankroll": 7090,
         "peakBankroll": 7510,
-        "profitPeriodRatio": 0.2517,
-        "netToDrawdown": 5.0619,
+        "profitPeriodRatio": 0.2541,
+        "netToDrawdown": 5.3894,
         "series": {
           "bankroll": [
             {
@@ -53727,6 +53887,10 @@
             {
               "issue": 2026332,
               "value": 6720
+            },
+            {
+              "issue": 2026333,
+              "value": 7090
             }
           ],
           "equity": [
@@ -54937,6 +55101,10 @@
             {
               "issue": 2026332,
               "value": 5720
+            },
+            {
+              "issue": 2026333,
+              "value": 6090
             }
           ],
           "drawdown": [
@@ -56147,6 +56315,10 @@
             {
               "issue": 2026332,
               "value": 790
+            },
+            {
+              "issue": 2026333,
+              "value": 420
             }
           ],
           "hitRate": [
@@ -57357,6 +57529,10 @@
             {
               "issue": 2026332,
               "value": 0.2
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -57369,26 +57545,26 @@
       "strategyId": "M",
       "name": "慧算模式 Top8核心+动态补码",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 26020,
-        "hitCount": 67,
-        "hitRate": 0.2219,
-        "hitRate10": 0.1,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 26140,
+        "hitCount": 68,
+        "hitRate": 0.2244,
+        "hitRate10": 0.2,
+        "hitRate20": 0.2,
         "hitRate30": 0.1667,
-        "cumulativeNet": 5470,
-        "roi": 0.2102,
-        "avgPerPeriod": 18.1126,
+        "cumulativeNet": 5820,
+        "roi": 0.2226,
+        "avgPerPeriod": 19.2079,
         "maxConsecutiveMiss": 12,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1270,
-        "maxDrawdownRate": 0.0488,
-        "currentDrawdown": 1040,
-        "finalBankroll": 6470,
+        "maxDrawdownRate": 0.0486,
+        "currentDrawdown": 690,
+        "finalBankroll": 6820,
         "peakBankroll": 7510,
-        "profitPeriodRatio": 0.2219,
-        "netToDrawdown": 4.3071,
+        "profitPeriodRatio": 0.2244,
+        "netToDrawdown": 4.5827,
         "series": {
           "bankroll": [
             {
@@ -58598,6 +58774,10 @@
             {
               "issue": 2026332,
               "value": 6470
+            },
+            {
+              "issue": 2026333,
+              "value": 6820
             }
           ],
           "equity": [
@@ -59808,6 +59988,10 @@
             {
               "issue": 2026332,
               "value": 5470
+            },
+            {
+              "issue": 2026333,
+              "value": 5820
             }
           ],
           "drawdown": [
@@ -61018,6 +61202,10 @@
             {
               "issue": 2026332,
               "value": 1040
+            },
+            {
+              "issue": 2026333,
+              "value": 690
             }
           ],
           "hitRate": [
@@ -62228,6 +62416,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -62240,26 +62432,26 @@
       "strategyId": "C",
       "name": "双生肖候选池→10码",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 24920,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 25000,
         "hitCount": 63,
-        "hitRate": 0.2086,
-        "hitRate10": 0.2,
+        "hitRate": 0.2079,
+        "hitRate10": 0.1,
         "hitRate20": 0.15,
         "hitRate30": 0.2,
-        "cumulativeNet": 4690,
-        "roi": 0.1882,
-        "avgPerPeriod": 15.5298,
+        "cumulativeNet": 4610,
+        "roi": 0.1844,
+        "avgPerPeriod": 15.2145,
         "maxConsecutiveMiss": 16,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 3,
         "maxDrawdown": 1670,
-        "maxDrawdownRate": 0.067,
-        "currentDrawdown": 480,
-        "finalBankroll": 5690,
+        "maxDrawdownRate": 0.0668,
+        "currentDrawdown": 560,
+        "finalBankroll": 5610,
         "peakBankroll": 6170,
-        "profitPeriodRatio": 0.2086,
-        "netToDrawdown": 2.8084,
+        "profitPeriodRatio": 0.2079,
+        "netToDrawdown": 2.7605,
         "series": {
           "bankroll": [
             {
@@ -63469,6 +63661,10 @@
             {
               "issue": 2026332,
               "value": 5690
+            },
+            {
+              "issue": 2026333,
+              "value": 5610
             }
           ],
           "equity": [
@@ -64679,6 +64875,10 @@
             {
               "issue": 2026332,
               "value": 4690
+            },
+            {
+              "issue": 2026333,
+              "value": 4610
             }
           ],
           "drawdown": [
@@ -65889,6 +66089,10 @@
             {
               "issue": 2026332,
               "value": 480
+            },
+            {
+              "issue": 2026333,
+              "value": 560
             }
           ],
           "hitRate": [
@@ -67099,6 +67303,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -67111,26 +67319,26 @@
       "strategyId": "F",
       "name": "五生肖候选池→10码",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 29600,
-        "hitCount": 71,
-        "hitRate": 0.2351,
-        "hitRate10": 0.1,
-        "hitRate20": 0.2,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 29700,
+        "hitCount": 72,
+        "hitRate": 0.2376,
+        "hitRate10": 0.2,
+        "hitRate20": 0.25,
         "hitRate30": 0.2,
-        "cumulativeNet": 3770,
-        "roi": 0.1274,
-        "avgPerPeriod": 12.4834,
+        "cumulativeNet": 4140,
+        "roi": 0.1394,
+        "avgPerPeriod": 13.6634,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 2170,
-        "maxDrawdownRate": 0.0733,
-        "currentDrawdown": 1810,
-        "finalBankroll": 4770,
+        "maxDrawdownRate": 0.0731,
+        "currentDrawdown": 1440,
+        "finalBankroll": 5140,
         "peakBankroll": 6580,
-        "profitPeriodRatio": 0.2351,
-        "netToDrawdown": 1.7373,
+        "profitPeriodRatio": 0.2376,
+        "netToDrawdown": 1.9078,
         "series": {
           "bankroll": [
             {
@@ -68340,6 +68548,10 @@
             {
               "issue": 2026332,
               "value": 4770
+            },
+            {
+              "issue": 2026333,
+              "value": 5140
             }
           ],
           "equity": [
@@ -69550,6 +69762,10 @@
             {
               "issue": 2026332,
               "value": 3770
+            },
+            {
+              "issue": 2026333,
+              "value": 4140
             }
           ],
           "drawdown": [
@@ -70760,6 +70976,10 @@
             {
               "issue": 2026332,
               "value": 1810
+            },
+            {
+              "issue": 2026333,
+              "value": 1440
             }
           ],
           "hitRate": [
@@ -71970,6 +72190,10 @@
             {
               "issue": 2026332,
               "value": 0.2
+            },
+            {
+              "issue": 2026333,
+              "value": 0.25
             }
           ]
         }
@@ -71982,26 +72206,26 @@
       "strategyId": "J",
       "name": "动态TopN（对照）",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 24140,
-        "hitCount": 59,
-        "hitRate": 0.1954,
-        "hitRate10": 0.1,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 24260,
+        "hitCount": 60,
+        "hitRate": 0.198,
+        "hitRate10": 0.2,
+        "hitRate20": 0.2,
         "hitRate30": 0.1667,
-        "cumulativeNet": 3590,
-        "roi": 0.1487,
-        "avgPerPeriod": 11.8874,
+        "cumulativeNet": 3940,
+        "roi": 0.1624,
+        "avgPerPeriod": 13.0033,
         "maxConsecutiveMiss": 14,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1270,
-        "maxDrawdownRate": 0.0526,
-        "currentDrawdown": 1040,
-        "finalBankroll": 4590,
+        "maxDrawdownRate": 0.0523,
+        "currentDrawdown": 690,
+        "finalBankroll": 4940,
         "peakBankroll": 5630,
-        "profitPeriodRatio": 0.1954,
-        "netToDrawdown": 2.8268,
+        "profitPeriodRatio": 0.198,
+        "netToDrawdown": 3.1024,
         "series": {
           "bankroll": [
             {
@@ -73211,6 +73435,10 @@
             {
               "issue": 2026332,
               "value": 4590
+            },
+            {
+              "issue": 2026333,
+              "value": 4940
             }
           ],
           "equity": [
@@ -74421,6 +74649,10 @@
             {
               "issue": 2026332,
               "value": 3590
+            },
+            {
+              "issue": 2026333,
+              "value": 3940
             }
           ],
           "drawdown": [
@@ -75631,6 +75863,10 @@
             {
               "issue": 2026332,
               "value": 1040
+            },
+            {
+              "issue": 2026333,
+              "value": 690
             }
           ],
           "hitRate": [
@@ -76841,6 +77077,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -76853,26 +77093,26 @@
       "strategyId": "G",
       "name": "49全数字→10码（对照）",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 30000,
-        "hitCount": 69,
-        "hitRate": 0.2285,
-        "hitRate10": 0.2,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 30100,
+        "hitCount": 70,
+        "hitRate": 0.231,
+        "hitRate10": 0.3,
+        "hitRate20": 0.2,
         "hitRate30": 0.2,
-        "cumulativeNet": 2430,
-        "roi": 0.081,
-        "avgPerPeriod": 8.0464,
+        "cumulativeNet": 2800,
+        "roi": 0.093,
+        "avgPerPeriod": 9.2409,
         "maxConsecutiveMiss": 14,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1730,
-        "maxDrawdownRate": 0.0577,
-        "currentDrawdown": 1490,
-        "finalBankroll": 3430,
+        "maxDrawdownRate": 0.0575,
+        "currentDrawdown": 1120,
+        "finalBankroll": 3800,
         "peakBankroll": 4920,
-        "profitPeriodRatio": 0.2285,
-        "netToDrawdown": 1.4046,
+        "profitPeriodRatio": 0.231,
+        "netToDrawdown": 1.6185,
         "series": {
           "bankroll": [
             {
@@ -78082,6 +78322,10 @@
             {
               "issue": 2026332,
               "value": 3430
+            },
+            {
+              "issue": 2026333,
+              "value": 3800
             }
           ],
           "equity": [
@@ -79292,6 +79536,10 @@
             {
               "issue": 2026332,
               "value": 2430
+            },
+            {
+              "issue": 2026333,
+              "value": 2800
             }
           ],
           "drawdown": [
@@ -80502,6 +80750,10 @@
             {
               "issue": 2026332,
               "value": 1490
+            },
+            {
+              "issue": 2026333,
+              "value": 1120
             }
           ],
           "hitRate": [
@@ -81712,6 +81964,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -81724,26 +81980,26 @@
       "strategyId": "A",
       "name": "原版生肖全码+补码（对照）",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 28520,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 28620,
         "hitCount": 65,
-        "hitRate": 0.2152,
+        "hitRate": 0.2145,
         "hitRate10": 0.3,
         "hitRate20": 0.2,
         "hitRate30": 0.1333,
-        "cumulativeNet": 2030,
-        "roi": 0.0712,
-        "avgPerPeriod": 6.7219,
+        "cumulativeNet": 1930,
+        "roi": 0.0674,
+        "avgPerPeriod": 6.3696,
         "maxConsecutiveMiss": 38,
-        "currentConsecutiveMiss": 0,
+        "currentConsecutiveMiss": 1,
         "maxDrawdown": 3030,
-        "maxDrawdownRate": 0.1062,
-        "currentDrawdown": 1180,
-        "finalBankroll": 3030,
+        "maxDrawdownRate": 0.1059,
+        "currentDrawdown": 1280,
+        "finalBankroll": 2930,
         "peakBankroll": 4210,
-        "profitPeriodRatio": 0.2152,
-        "netToDrawdown": 0.67,
+        "profitPeriodRatio": 0.2145,
+        "netToDrawdown": 0.637,
         "series": {
           "bankroll": [
             {
@@ -82953,6 +83209,10 @@
             {
               "issue": 2026332,
               "value": 3030
+            },
+            {
+              "issue": 2026333,
+              "value": 2930
             }
           ],
           "equity": [
@@ -84163,6 +84423,10 @@
             {
               "issue": 2026332,
               "value": 2030
+            },
+            {
+              "issue": 2026333,
+              "value": 1930
             }
           ],
           "drawdown": [
@@ -85373,6 +85637,10 @@
             {
               "issue": 2026332,
               "value": 1180
+            },
+            {
+              "issue": 2026333,
+              "value": 1280
             }
           ],
           "hitRate": [
@@ -86583,6 +86851,10 @@
             {
               "issue": 2026332,
               "value": 0.2
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -86595,26 +86867,26 @@
       "strategyId": "B",
       "name": "单生肖数字补齐（对照）",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 29200,
-        "hitCount": 65,
-        "hitRate": 0.2152,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 29300,
+        "hitCount": 66,
+        "hitRate": 0.2178,
         "hitRate10": 0.3,
-        "hitRate20": 0.2,
+        "hitRate20": 0.25,
         "hitRate30": 0.2667,
-        "cumulativeNet": 1350,
-        "roi": 0.0462,
-        "avgPerPeriod": 4.4702,
+        "cumulativeNet": 1720,
+        "roi": 0.0587,
+        "avgPerPeriod": 5.6766,
         "maxConsecutiveMiss": 29,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 2580,
-        "maxDrawdownRate": 0.0884,
-        "currentDrawdown": 770,
-        "finalBankroll": 2350,
+        "maxDrawdownRate": 0.0881,
+        "currentDrawdown": 400,
+        "finalBankroll": 2720,
         "peakBankroll": 3120,
-        "profitPeriodRatio": 0.2152,
-        "netToDrawdown": 0.5233,
+        "profitPeriodRatio": 0.2178,
+        "netToDrawdown": 0.6667,
         "series": {
           "bankroll": [
             {
@@ -87824,6 +88096,10 @@
             {
               "issue": 2026332,
               "value": 2350
+            },
+            {
+              "issue": 2026333,
+              "value": 2720
             }
           ],
           "equity": [
@@ -89034,6 +89310,10 @@
             {
               "issue": 2026332,
               "value": 1350
+            },
+            {
+              "issue": 2026333,
+              "value": 1720
             }
           ],
           "drawdown": [
@@ -90244,6 +90524,10 @@
             {
               "issue": 2026332,
               "value": 770
+            },
+            {
+              "issue": 2026333,
+              "value": 400
             }
           ],
           "hitRate": [
@@ -91454,6 +91738,10 @@
             {
               "issue": 2026332,
               "value": 0.2
+            },
+            {
+              "issue": 2026333,
+              "value": 0.25
             }
           ]
         }
@@ -91466,26 +91754,26 @@
     {
       "fraction": 0.1,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 15250,
-        "hitCount": 46,
-        "hitRate": 0.1523,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 15300,
+        "hitCount": 47,
+        "hitRate": 0.1551,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 6370,
-        "roi": 0.4177,
-        "avgPerPeriod": 21.0927,
+        "cumulativeNet": 6790,
+        "roi": 0.4438,
+        "avgPerPeriod": 22.4092,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 850,
-        "maxDrawdownRate": 0.0557,
-        "currentDrawdown": 380,
-        "finalBankroll": 7370,
-        "peakBankroll": 7750,
-        "profitPeriodRatio": 0.1523,
-        "netToDrawdown": 7.4941,
+        "maxDrawdownRate": 0.0556,
+        "currentDrawdown": 0,
+        "finalBankroll": 7790,
+        "peakBankroll": 7790,
+        "profitPeriodRatio": 0.1551,
+        "netToDrawdown": 7.9882,
         "series": {
           "bankroll": [
             {
@@ -92695,6 +92983,10 @@
             {
               "issue": 2026332,
               "value": 7370
+            },
+            {
+              "issue": 2026333,
+              "value": 7790
             }
           ],
           "equity": [
@@ -93905,6 +94197,10 @@
             {
               "issue": 2026332,
               "value": 6370
+            },
+            {
+              "issue": 2026333,
+              "value": 6790
             }
           ],
           "drawdown": [
@@ -95115,6 +95411,10 @@
             {
               "issue": 2026332,
               "value": 380
+            },
+            {
+              "issue": 2026333,
+              "value": 0
             }
           ],
           "hitRate": [
@@ -96325,6 +96625,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -96333,26 +96637,26 @@
     {
       "fraction": 0.25,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 15250,
-        "hitCount": 46,
-        "hitRate": 0.1523,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 15300,
+        "hitCount": 47,
+        "hitRate": 0.1551,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 6370,
-        "roi": 0.4177,
-        "avgPerPeriod": 21.0927,
+        "cumulativeNet": 6790,
+        "roi": 0.4438,
+        "avgPerPeriod": 22.4092,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 850,
-        "maxDrawdownRate": 0.0557,
-        "currentDrawdown": 380,
-        "finalBankroll": 7370,
-        "peakBankroll": 7750,
-        "profitPeriodRatio": 0.1523,
-        "netToDrawdown": 7.4941,
+        "maxDrawdownRate": 0.0556,
+        "currentDrawdown": 0,
+        "finalBankroll": 7790,
+        "peakBankroll": 7790,
+        "profitPeriodRatio": 0.1551,
+        "netToDrawdown": 7.9882,
         "series": {
           "bankroll": [
             {
@@ -97562,6 +97866,10 @@
             {
               "issue": 2026332,
               "value": 7370
+            },
+            {
+              "issue": 2026333,
+              "value": 7790
             }
           ],
           "equity": [
@@ -98772,6 +99080,10 @@
             {
               "issue": 2026332,
               "value": 6370
+            },
+            {
+              "issue": 2026333,
+              "value": 6790
             }
           ],
           "drawdown": [
@@ -99982,6 +100294,10 @@
             {
               "issue": 2026332,
               "value": 380
+            },
+            {
+              "issue": 2026333,
+              "value": 0
             }
           ],
           "hitRate": [
@@ -101192,6 +101508,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -101200,26 +101520,26 @@
     {
       "fraction": 0.5,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 15250,
-        "hitCount": 46,
-        "hitRate": 0.1523,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 15300,
+        "hitCount": 47,
+        "hitRate": 0.1551,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 6370,
-        "roi": 0.4177,
-        "avgPerPeriod": 21.0927,
+        "cumulativeNet": 6790,
+        "roi": 0.4438,
+        "avgPerPeriod": 22.4092,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 850,
-        "maxDrawdownRate": 0.0557,
-        "currentDrawdown": 380,
-        "finalBankroll": 7370,
-        "peakBankroll": 7750,
-        "profitPeriodRatio": 0.1523,
-        "netToDrawdown": 7.4941,
+        "maxDrawdownRate": 0.0556,
+        "currentDrawdown": 0,
+        "finalBankroll": 7790,
+        "peakBankroll": 7790,
+        "profitPeriodRatio": 0.1551,
+        "netToDrawdown": 7.9882,
         "series": {
           "bankroll": [
             {
@@ -102429,6 +102749,10 @@
             {
               "issue": 2026332,
               "value": 7370
+            },
+            {
+              "issue": 2026333,
+              "value": 7790
             }
           ],
           "equity": [
@@ -103639,6 +103963,10 @@
             {
               "issue": 2026332,
               "value": 6370
+            },
+            {
+              "issue": 2026333,
+              "value": 6790
             }
           ],
           "drawdown": [
@@ -104849,6 +105177,10 @@
             {
               "issue": 2026332,
               "value": 380
+            },
+            {
+              "issue": 2026333,
+              "value": 0
             }
           ],
           "hitRate": [
@@ -106059,6 +106391,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -106071,26 +106407,26 @@
       "note": "早期算法版本，用于对照参考。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 28520,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 28620,
         "hitCount": 65,
-        "hitRate": 0.2152,
+        "hitRate": 0.2145,
         "hitRate10": 0.3,
         "hitRate20": 0.2,
         "hitRate30": 0.1333,
-        "cumulativeNet": 2030,
-        "roi": 0.0712,
-        "avgPerPeriod": 6.7219,
+        "cumulativeNet": 1930,
+        "roi": 0.0674,
+        "avgPerPeriod": 6.3696,
         "maxConsecutiveMiss": 38,
-        "currentConsecutiveMiss": 0,
+        "currentConsecutiveMiss": 1,
         "maxDrawdown": 3030,
-        "maxDrawdownRate": 0.1062,
-        "currentDrawdown": 1180,
-        "finalBankroll": 3030,
+        "maxDrawdownRate": 0.1059,
+        "currentDrawdown": 1280,
+        "finalBankroll": 2930,
         "peakBankroll": 4210,
-        "profitPeriodRatio": 0.2152,
-        "netToDrawdown": 0.67,
+        "profitPeriodRatio": 0.2145,
+        "netToDrawdown": 0.637,
         "series": {
           "bankroll": [
             {
@@ -107300,6 +107636,10 @@
             {
               "issue": 2026332,
               "value": 3030
+            },
+            {
+              "issue": 2026333,
+              "value": 2930
             }
           ],
           "equity": [
@@ -108510,6 +108850,10 @@
             {
               "issue": 2026332,
               "value": 2030
+            },
+            {
+              "issue": 2026333,
+              "value": 1930
             }
           ],
           "drawdown": [
@@ -109720,6 +110064,10 @@
             {
               "issue": 2026332,
               "value": 1180
+            },
+            {
+              "issue": 2026333,
+              "value": 1280
             }
           ],
           "hitRate": [
@@ -110929,6 +111277,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.2
+            },
+            {
+              "issue": 2026333,
               "value": 0.2
             }
           ]
@@ -112143,6 +112495,10 @@
           {
             "issue": 2026332,
             "value": 3030
+          },
+          {
+            "issue": 2026333,
+            "value": 2930
           }
         ],
         "equity": [
@@ -113353,6 +113709,10 @@
           {
             "issue": 2026332,
             "value": 2030
+          },
+          {
+            "issue": 2026333,
+            "value": 1930
           }
         ],
         "drawdown": [
@@ -114563,6 +114923,10 @@
           {
             "issue": 2026332,
             "value": 1180
+          },
+          {
+            "issue": 2026333,
+            "value": 1280
           }
         ],
         "hitRate": [
@@ -115773,6 +116137,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -115782,26 +116150,26 @@
       "note": "只看第一生肖方向，用于对照参考。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 29200,
-        "hitCount": 65,
-        "hitRate": 0.2152,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 29300,
+        "hitCount": 66,
+        "hitRate": 0.2178,
         "hitRate10": 0.3,
-        "hitRate20": 0.2,
+        "hitRate20": 0.25,
         "hitRate30": 0.2667,
-        "cumulativeNet": 1350,
-        "roi": 0.0462,
-        "avgPerPeriod": 4.4702,
+        "cumulativeNet": 1720,
+        "roi": 0.0587,
+        "avgPerPeriod": 5.6766,
         "maxConsecutiveMiss": 29,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 2580,
-        "maxDrawdownRate": 0.0884,
-        "currentDrawdown": 770,
-        "finalBankroll": 2350,
+        "maxDrawdownRate": 0.0881,
+        "currentDrawdown": 400,
+        "finalBankroll": 2720,
         "peakBankroll": 3120,
-        "profitPeriodRatio": 0.2152,
-        "netToDrawdown": 0.5233,
+        "profitPeriodRatio": 0.2178,
+        "netToDrawdown": 0.6667,
         "series": {
           "bankroll": [
             {
@@ -117011,6 +117379,10 @@
             {
               "issue": 2026332,
               "value": 2350
+            },
+            {
+              "issue": 2026333,
+              "value": 2720
             }
           ],
           "equity": [
@@ -118221,6 +118593,10 @@
             {
               "issue": 2026332,
               "value": 1350
+            },
+            {
+              "issue": 2026333,
+              "value": 1720
             }
           ],
           "drawdown": [
@@ -119431,6 +119807,10 @@
             {
               "issue": 2026332,
               "value": 770
+            },
+            {
+              "issue": 2026333,
+              "value": 400
             }
           ],
           "hitRate": [
@@ -120641,6 +121021,10 @@
             {
               "issue": 2026332,
               "value": 0.2
+            },
+            {
+              "issue": 2026333,
+              "value": 0.25
             }
           ]
         }
@@ -121854,6 +122238,10 @@
           {
             "issue": 2026332,
             "value": 2350
+          },
+          {
+            "issue": 2026333,
+            "value": 2720
           }
         ],
         "equity": [
@@ -123064,6 +123452,10 @@
           {
             "issue": 2026332,
             "value": 1350
+          },
+          {
+            "issue": 2026333,
+            "value": 1720
           }
         ],
         "drawdown": [
@@ -124274,6 +124666,10 @@
           {
             "issue": 2026332,
             "value": 770
+          },
+          {
+            "issue": 2026333,
+            "value": 400
           }
         ],
         "hitRate": [
@@ -125484,6 +125880,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.25
           }
         ]
       }
@@ -125493,26 +125893,26 @@
       "note": "候选范围较窄，稳定性一般。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 24920,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 25000,
         "hitCount": 63,
-        "hitRate": 0.2086,
-        "hitRate10": 0.2,
+        "hitRate": 0.2079,
+        "hitRate10": 0.1,
         "hitRate20": 0.15,
         "hitRate30": 0.2,
-        "cumulativeNet": 4690,
-        "roi": 0.1882,
-        "avgPerPeriod": 15.5298,
+        "cumulativeNet": 4610,
+        "roi": 0.1844,
+        "avgPerPeriod": 15.2145,
         "maxConsecutiveMiss": 16,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 3,
         "maxDrawdown": 1670,
-        "maxDrawdownRate": 0.067,
-        "currentDrawdown": 480,
-        "finalBankroll": 5690,
+        "maxDrawdownRate": 0.0668,
+        "currentDrawdown": 560,
+        "finalBankroll": 5610,
         "peakBankroll": 6170,
-        "profitPeriodRatio": 0.2086,
-        "netToDrawdown": 2.8084,
+        "profitPeriodRatio": 0.2079,
+        "netToDrawdown": 2.7605,
         "series": {
           "bankroll": [
             {
@@ -126722,6 +127122,10 @@
             {
               "issue": 2026332,
               "value": 5690
+            },
+            {
+              "issue": 2026333,
+              "value": 5610
             }
           ],
           "equity": [
@@ -127932,6 +128336,10 @@
             {
               "issue": 2026332,
               "value": 4690
+            },
+            {
+              "issue": 2026333,
+              "value": 4610
             }
           ],
           "drawdown": [
@@ -129142,6 +129550,10 @@
             {
               "issue": 2026332,
               "value": 480
+            },
+            {
+              "issue": 2026333,
+              "value": 560
             }
           ],
           "hitRate": [
@@ -130351,6 +130763,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.15
+            },
+            {
+              "issue": 2026333,
               "value": 0.15
             }
           ]
@@ -131565,6 +131981,10 @@
           {
             "issue": 2026332,
             "value": 5690
+          },
+          {
+            "issue": 2026333,
+            "value": 5610
           }
         ],
         "equity": [
@@ -132775,6 +133195,10 @@
           {
             "issue": 2026332,
             "value": 4690
+          },
+          {
+            "issue": 2026333,
+            "value": 4610
           }
         ],
         "drawdown": [
@@ -133985,6 +134409,10 @@
           {
             "issue": 2026332,
             "value": 480
+          },
+          {
+            "issue": 2026333,
+            "value": 560
           }
         ],
         "hitRate": [
@@ -135195,6 +135623,10 @@
           {
             "issue": 2026332,
             "value": 0.15
+          },
+          {
+            "issue": 2026333,
+            "value": 0.15
           }
         ]
       }
@@ -135204,26 +135636,26 @@
       "note": "命中率、收益与预算之间较平衡，是当前默认主策略。",
       "mode": "zhuge",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 30000,
-        "hitCount": 76,
-        "hitRate": 0.2517,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 30100,
+        "hitCount": 77,
+        "hitRate": 0.2541,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2333,
-        "cumulativeNet": 5720,
-        "roi": 0.1907,
-        "avgPerPeriod": 18.9404,
+        "cumulativeNet": 6090,
+        "roi": 0.2023,
+        "avgPerPeriod": 20.099,
         "maxConsecutiveMiss": 12,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1130,
-        "maxDrawdownRate": 0.0377,
-        "currentDrawdown": 790,
-        "finalBankroll": 6720,
+        "maxDrawdownRate": 0.0375,
+        "currentDrawdown": 420,
+        "finalBankroll": 7090,
         "peakBankroll": 7510,
-        "profitPeriodRatio": 0.2517,
-        "netToDrawdown": 5.0619,
+        "profitPeriodRatio": 0.2541,
+        "netToDrawdown": 5.3894,
         "series": {
           "bankroll": [
             {
@@ -136433,6 +136865,10 @@
             {
               "issue": 2026332,
               "value": 6720
+            },
+            {
+              "issue": 2026333,
+              "value": 7090
             }
           ],
           "equity": [
@@ -137643,6 +138079,10 @@
             {
               "issue": 2026332,
               "value": 5720
+            },
+            {
+              "issue": 2026333,
+              "value": 6090
             }
           ],
           "drawdown": [
@@ -138853,6 +139293,10 @@
             {
               "issue": 2026332,
               "value": 790
+            },
+            {
+              "issue": 2026333,
+              "value": 420
             }
           ],
           "hitRate": [
@@ -140062,6 +140506,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.2
+            },
+            {
+              "issue": 2026333,
               "value": 0.2
             }
           ]
@@ -141276,6 +141724,10 @@
           {
             "issue": 2026332,
             "value": 6720
+          },
+          {
+            "issue": 2026333,
+            "value": 7090
           }
         ],
         "equity": [
@@ -142486,6 +142938,10 @@
           {
             "issue": 2026332,
             "value": 5720
+          },
+          {
+            "issue": 2026333,
+            "value": 6090
           }
         ],
         "drawdown": [
@@ -143696,6 +144152,10 @@
           {
             "issue": 2026332,
             "value": 790
+          },
+          {
+            "issue": 2026333,
+            "value": 420
           }
         ],
         "hitRate": [
@@ -144906,6 +145366,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -144915,26 +145379,26 @@
       "note": "多一个生肖方向，覆盖略有提升。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 29720,
-        "hitCount": 77,
-        "hitRate": 0.255,
-        "hitRate10": 0.1,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 29820,
+        "hitCount": 78,
+        "hitRate": 0.2574,
+        "hitRate10": 0.2,
+        "hitRate20": 0.2,
         "hitRate30": 0.1667,
-        "cumulativeNet": 6470,
-        "roi": 0.2177,
-        "avgPerPeriod": 21.4238,
+        "cumulativeNet": 6840,
+        "roi": 0.2294,
+        "avgPerPeriod": 22.5743,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1900,
-        "maxDrawdownRate": 0.0639,
-        "currentDrawdown": 1690,
-        "finalBankroll": 7470,
+        "maxDrawdownRate": 0.0637,
+        "currentDrawdown": 1320,
+        "finalBankroll": 7840,
         "peakBankroll": 9160,
-        "profitPeriodRatio": 0.255,
-        "netToDrawdown": 3.4053,
+        "profitPeriodRatio": 0.2574,
+        "netToDrawdown": 3.6,
         "series": {
           "bankroll": [
             {
@@ -146144,6 +146608,10 @@
             {
               "issue": 2026332,
               "value": 7470
+            },
+            {
+              "issue": 2026333,
+              "value": 7840
             }
           ],
           "equity": [
@@ -147354,6 +147822,10 @@
             {
               "issue": 2026332,
               "value": 6470
+            },
+            {
+              "issue": 2026333,
+              "value": 6840
             }
           ],
           "drawdown": [
@@ -148564,6 +149036,10 @@
             {
               "issue": 2026332,
               "value": 1690
+            },
+            {
+              "issue": 2026333,
+              "value": 1320
             }
           ],
           "hitRate": [
@@ -149774,6 +150250,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -150987,6 +151467,10 @@
           {
             "issue": 2026332,
             "value": 7470
+          },
+          {
+            "issue": 2026333,
+            "value": 7840
           }
         ],
         "equity": [
@@ -152197,6 +152681,10 @@
           {
             "issue": 2026332,
             "value": 6470
+          },
+          {
+            "issue": 2026333,
+            "value": 6840
           }
         ],
         "drawdown": [
@@ -153407,6 +153895,10 @@
           {
             "issue": 2026332,
             "value": 1690
+          },
+          {
+            "issue": 2026333,
+            "value": 1320
           }
         ],
         "hitRate": [
@@ -154617,6 +155109,10 @@
           {
             "issue": 2026332,
             "value": 0.15
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -154626,26 +155122,26 @@
       "note": "五个生肖候选池，覆盖更广。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 29600,
-        "hitCount": 71,
-        "hitRate": 0.2351,
-        "hitRate10": 0.1,
-        "hitRate20": 0.2,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 29700,
+        "hitCount": 72,
+        "hitRate": 0.2376,
+        "hitRate10": 0.2,
+        "hitRate20": 0.25,
         "hitRate30": 0.2,
-        "cumulativeNet": 3770,
-        "roi": 0.1274,
-        "avgPerPeriod": 12.4834,
+        "cumulativeNet": 4140,
+        "roi": 0.1394,
+        "avgPerPeriod": 13.6634,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 2170,
-        "maxDrawdownRate": 0.0733,
-        "currentDrawdown": 1810,
-        "finalBankroll": 4770,
+        "maxDrawdownRate": 0.0731,
+        "currentDrawdown": 1440,
+        "finalBankroll": 5140,
         "peakBankroll": 6580,
-        "profitPeriodRatio": 0.2351,
-        "netToDrawdown": 1.7373,
+        "profitPeriodRatio": 0.2376,
+        "netToDrawdown": 1.9078,
         "series": {
           "bankroll": [
             {
@@ -155855,6 +156351,10 @@
             {
               "issue": 2026332,
               "value": 4770
+            },
+            {
+              "issue": 2026333,
+              "value": 5140
             }
           ],
           "equity": [
@@ -157065,6 +157565,10 @@
             {
               "issue": 2026332,
               "value": 3770
+            },
+            {
+              "issue": 2026333,
+              "value": 4140
             }
           ],
           "drawdown": [
@@ -158275,6 +158779,10 @@
             {
               "issue": 2026332,
               "value": 1810
+            },
+            {
+              "issue": 2026333,
+              "value": 1440
             }
           ],
           "hitRate": [
@@ -159485,6 +159993,10 @@
             {
               "issue": 2026332,
               "value": 0.2
+            },
+            {
+              "issue": 2026333,
+              "value": 0.25
             }
           ]
         }
@@ -160698,6 +161210,10 @@
           {
             "issue": 2026332,
             "value": 4770
+          },
+          {
+            "issue": 2026333,
+            "value": 5140
           }
         ],
         "equity": [
@@ -161908,6 +162424,10 @@
           {
             "issue": 2026332,
             "value": 3770
+          },
+          {
+            "issue": 2026333,
+            "value": 4140
           }
         ],
         "drawdown": [
@@ -163118,6 +163638,10 @@
           {
             "issue": 2026332,
             "value": 1810
+          },
+          {
+            "issue": 2026333,
+            "value": 1440
           }
         ],
         "hitRate": [
@@ -164328,6 +164852,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.25
           }
         ]
       }
@@ -164337,26 +164865,26 @@
       "note": "不看生肖方向，直接在全数字中选码。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 30000,
-        "hitCount": 69,
-        "hitRate": 0.2285,
-        "hitRate10": 0.2,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 30100,
+        "hitCount": 70,
+        "hitRate": 0.231,
+        "hitRate10": 0.3,
+        "hitRate20": 0.2,
         "hitRate30": 0.2,
-        "cumulativeNet": 2430,
-        "roi": 0.081,
-        "avgPerPeriod": 8.0464,
+        "cumulativeNet": 2800,
+        "roi": 0.093,
+        "avgPerPeriod": 9.2409,
         "maxConsecutiveMiss": 14,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1730,
-        "maxDrawdownRate": 0.0577,
-        "currentDrawdown": 1490,
-        "finalBankroll": 3430,
+        "maxDrawdownRate": 0.0575,
+        "currentDrawdown": 1120,
+        "finalBankroll": 3800,
         "peakBankroll": 4920,
-        "profitPeriodRatio": 0.2285,
-        "netToDrawdown": 1.4046,
+        "profitPeriodRatio": 0.231,
+        "netToDrawdown": 1.6185,
         "series": {
           "bankroll": [
             {
@@ -165566,6 +166094,10 @@
             {
               "issue": 2026332,
               "value": 3430
+            },
+            {
+              "issue": 2026333,
+              "value": 3800
             }
           ],
           "equity": [
@@ -166776,6 +167308,10 @@
             {
               "issue": 2026332,
               "value": 2430
+            },
+            {
+              "issue": 2026333,
+              "value": 2800
             }
           ],
           "drawdown": [
@@ -167986,6 +168522,10 @@
             {
               "issue": 2026332,
               "value": 1490
+            },
+            {
+              "issue": 2026333,
+              "value": 1120
             }
           ],
           "hitRate": [
@@ -169196,6 +169736,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -170409,6 +170953,10 @@
           {
             "issue": 2026332,
             "value": 3430
+          },
+          {
+            "issue": 2026333,
+            "value": 3800
           }
         ],
         "equity": [
@@ -171619,6 +172167,10 @@
           {
             "issue": 2026332,
             "value": 2430
+          },
+          {
+            "issue": 2026333,
+            "value": 2800
           }
         ],
         "drawdown": [
@@ -172829,6 +173381,10 @@
           {
             "issue": 2026332,
             "value": 1490
+          },
+          {
+            "issue": 2026333,
+            "value": 1120
           }
         ],
         "hitRate": [
@@ -174039,6 +174595,10 @@
           {
             "issue": 2026332,
             "value": 0.15
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -174048,26 +174608,26 @@
       "note": "投入更低，但覆盖明显减少。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 15100,
-        "hitCount": 46,
-        "hitRate": 0.1523,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 15150,
+        "hitCount": 47,
+        "hitRate": 0.1551,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 6520,
-        "roi": 0.4318,
-        "avgPerPeriod": 21.5894,
+        "cumulativeNet": 6940,
+        "roi": 0.4581,
+        "avgPerPeriod": 22.9043,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 850,
-        "maxDrawdownRate": 0.0563,
-        "currentDrawdown": 380,
-        "finalBankroll": 7520,
-        "peakBankroll": 7900,
-        "profitPeriodRatio": 0.1523,
-        "netToDrawdown": 7.6706,
+        "maxDrawdownRate": 0.0561,
+        "currentDrawdown": 0,
+        "finalBankroll": 7940,
+        "peakBankroll": 7940,
+        "profitPeriodRatio": 0.1551,
+        "netToDrawdown": 8.1647,
         "series": {
           "bankroll": [
             {
@@ -175277,6 +175837,10 @@
             {
               "issue": 2026332,
               "value": 7520
+            },
+            {
+              "issue": 2026333,
+              "value": 7940
             }
           ],
           "equity": [
@@ -176487,6 +177051,10 @@
             {
               "issue": 2026332,
               "value": 6520
+            },
+            {
+              "issue": 2026333,
+              "value": 6940
             }
           ],
           "drawdown": [
@@ -177697,6 +178265,10 @@
             {
               "issue": 2026332,
               "value": 380
+            },
+            {
+              "issue": 2026333,
+              "value": 0
             }
           ],
           "hitRate": [
@@ -178907,6 +179479,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -180120,6 +180696,10 @@
           {
             "issue": 2026332,
             "value": 7520
+          },
+          {
+            "issue": 2026333,
+            "value": 7940
           }
         ],
         "equity": [
@@ -181330,6 +181910,10 @@
           {
             "issue": 2026332,
             "value": 6520
+          },
+          {
+            "issue": 2026333,
+            "value": 6940
           }
         ],
         "drawdown": [
@@ -182540,6 +183124,10 @@
           {
             "issue": 2026332,
             "value": 380
+          },
+          {
+            "issue": 2026333,
+            "value": 0
           }
         ],
         "hitRate": [
@@ -183750,6 +184338,10 @@
           {
             "issue": 2026332,
             "value": 0.1
+          },
+          {
+            "issue": 2026333,
+            "value": 0.15
           }
         ]
       }
@@ -183759,26 +184351,26 @@
       "note": "投入较低，覆盖有限。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 18120,
-        "hitCount": 52,
-        "hitRate": 0.1722,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 18180,
+        "hitCount": 53,
+        "hitRate": 0.1749,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 6320,
-        "roi": 0.3488,
-        "avgPerPeriod": 20.9272,
+        "cumulativeNet": 6730,
+        "roi": 0.3702,
+        "avgPerPeriod": 22.2112,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1020,
-        "maxDrawdownRate": 0.0563,
-        "currentDrawdown": 720,
-        "finalBankroll": 7320,
+        "maxDrawdownRate": 0.0561,
+        "currentDrawdown": 310,
+        "finalBankroll": 7730,
         "peakBankroll": 8040,
-        "profitPeriodRatio": 0.1722,
-        "netToDrawdown": 6.1961,
+        "profitPeriodRatio": 0.1749,
+        "netToDrawdown": 6.598,
         "series": {
           "bankroll": [
             {
@@ -184988,6 +185580,10 @@
             {
               "issue": 2026332,
               "value": 7320
+            },
+            {
+              "issue": 2026333,
+              "value": 7730
             }
           ],
           "equity": [
@@ -186198,6 +186794,10 @@
             {
               "issue": 2026332,
               "value": 6320
+            },
+            {
+              "issue": 2026333,
+              "value": 6730
             }
           ],
           "drawdown": [
@@ -187408,6 +188008,10 @@
             {
               "issue": 2026332,
               "value": 720
+            },
+            {
+              "issue": 2026333,
+              "value": 310
             }
           ],
           "hitRate": [
@@ -188618,6 +189222,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -189831,6 +190439,10 @@
           {
             "issue": 2026332,
             "value": 7320
+          },
+          {
+            "issue": 2026333,
+            "value": 7730
           }
         ],
         "equity": [
@@ -191041,6 +191653,10 @@
           {
             "issue": 2026332,
             "value": 6320
+          },
+          {
+            "issue": 2026333,
+            "value": 6730
           }
         ],
         "drawdown": [
@@ -192251,6 +192867,10 @@
           {
             "issue": 2026332,
             "value": 720
+          },
+          {
+            "issue": 2026333,
+            "value": 310
           }
         ],
         "hitRate": [
@@ -193461,6 +194081,10 @@
           {
             "issue": 2026332,
             "value": 0.1
+          },
+          {
+            "issue": 2026333,
+            "value": 0.15
           }
         ]
       }
@@ -193470,26 +194094,26 @@
       "note": "投入较低，覆盖减少。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 20970,
-        "hitCount": 57,
-        "hitRate": 0.1887,
-        "hitRate10": 0.1,
-        "hitRate20": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 21040,
+        "hitCount": 58,
+        "hitRate": 0.1914,
+        "hitRate10": 0.2,
+        "hitRate20": 0.15,
         "hitRate30": 0.1333,
-        "cumulativeNet": 5820,
-        "roi": 0.2775,
-        "avgPerPeriod": 19.2715,
+        "cumulativeNet": 6220,
+        "roi": 0.2956,
+        "avgPerPeriod": 20.5281,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1490,
-        "maxDrawdownRate": 0.0711,
-        "currentDrawdown": 1220,
-        "finalBankroll": 6820,
+        "maxDrawdownRate": 0.0708,
+        "currentDrawdown": 820,
+        "finalBankroll": 7220,
         "peakBankroll": 8040,
-        "profitPeriodRatio": 0.1887,
-        "netToDrawdown": 3.906,
+        "profitPeriodRatio": 0.1914,
+        "netToDrawdown": 4.1745,
         "series": {
           "bankroll": [
             {
@@ -194699,6 +195323,10 @@
             {
               "issue": 2026332,
               "value": 6820
+            },
+            {
+              "issue": 2026333,
+              "value": 7220
             }
           ],
           "equity": [
@@ -195909,6 +196537,10 @@
             {
               "issue": 2026332,
               "value": 5820
+            },
+            {
+              "issue": 2026333,
+              "value": 6220
             }
           ],
           "drawdown": [
@@ -197119,6 +197751,10 @@
             {
               "issue": 2026332,
               "value": 1220
+            },
+            {
+              "issue": 2026333,
+              "value": 820
             }
           ],
           "hitRate": [
@@ -198329,6 +198965,10 @@
             {
               "issue": 2026332,
               "value": 0.1
+            },
+            {
+              "issue": 2026333,
+              "value": 0.15
             }
           ]
         }
@@ -199542,6 +200182,10 @@
           {
             "issue": 2026332,
             "value": 6820
+          },
+          {
+            "issue": 2026333,
+            "value": 7220
           }
         ],
         "equity": [
@@ -200752,6 +201396,10 @@
           {
             "issue": 2026332,
             "value": 5820
+          },
+          {
+            "issue": 2026333,
+            "value": 6220
           }
         ],
         "drawdown": [
@@ -201962,6 +202610,10 @@
           {
             "issue": 2026332,
             "value": 1220
+          },
+          {
+            "issue": 2026333,
+            "value": 820
           }
         ],
         "hitRate": [
@@ -203172,6 +203824,10 @@
           {
             "issue": 2026332,
             "value": 0.1
+          },
+          {
+            "issue": 2026333,
+            "value": 0.15
           }
         ]
       }
@@ -203181,26 +203837,26 @@
       "note": "精简方案，投入更低但覆盖减少。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 23920,
-        "hitCount": 65,
-        "hitRate": 0.2152,
-        "hitRate10": 0.1,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 24000,
+        "hitCount": 66,
+        "hitRate": 0.2178,
+        "hitRate10": 0.2,
+        "hitRate20": 0.2,
         "hitRate30": 0.1667,
-        "cumulativeNet": 6630,
-        "roi": 0.2772,
-        "avgPerPeriod": 21.9536,
+        "cumulativeNet": 7020,
+        "roi": 0.2925,
+        "avgPerPeriod": 23.1683,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1220,
-        "maxDrawdownRate": 0.051,
-        "currentDrawdown": 930,
-        "finalBankroll": 7630,
+        "maxDrawdownRate": 0.0508,
+        "currentDrawdown": 540,
+        "finalBankroll": 8020,
         "peakBankroll": 8560,
-        "profitPeriodRatio": 0.2152,
-        "netToDrawdown": 5.4344,
+        "profitPeriodRatio": 0.2178,
+        "netToDrawdown": 5.7541,
         "series": {
           "bankroll": [
             {
@@ -204410,6 +205066,10 @@
             {
               "issue": 2026332,
               "value": 7630
+            },
+            {
+              "issue": 2026333,
+              "value": 8020
             }
           ],
           "equity": [
@@ -205620,6 +206280,10 @@
             {
               "issue": 2026332,
               "value": 6630
+            },
+            {
+              "issue": 2026333,
+              "value": 7020
             }
           ],
           "drawdown": [
@@ -206830,6 +207494,10 @@
             {
               "issue": 2026332,
               "value": 930
+            },
+            {
+              "issue": 2026333,
+              "value": 540
             }
           ],
           "hitRate": [
@@ -208040,6 +208708,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -209253,6 +209925,10 @@
           {
             "issue": 2026332,
             "value": 7630
+          },
+          {
+            "issue": 2026333,
+            "value": 8020
           }
         ],
         "equity": [
@@ -210463,6 +211139,10 @@
           {
             "issue": 2026332,
             "value": 6630
+          },
+          {
+            "issue": 2026333,
+            "value": 7020
           }
         ],
         "drawdown": [
@@ -211673,6 +212353,10 @@
           {
             "issue": 2026332,
             "value": 930
+          },
+          {
+            "issue": 2026333,
+            "value": 540
           }
         ],
         "hitRate": [
@@ -212883,6 +213567,10 @@
           {
             "issue": 2026332,
             "value": 0.15
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -212892,26 +213580,26 @@
       "note": "接近默认方案的更低投入版本。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 26820,
-        "hitCount": 70,
-        "hitRate": 0.2318,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 26910,
+        "hitCount": 71,
+        "hitRate": 0.2343,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2,
-        "cumulativeNet": 6080,
-        "roi": 0.2267,
-        "avgPerPeriod": 20.1325,
+        "cumulativeNet": 6460,
+        "roi": 0.2401,
+        "avgPerPeriod": 21.3201,
         "maxConsecutiveMiss": 17,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1320,
-        "maxDrawdownRate": 0.0492,
-        "currentDrawdown": 840,
-        "finalBankroll": 7080,
+        "maxDrawdownRate": 0.0491,
+        "currentDrawdown": 460,
+        "finalBankroll": 7460,
         "peakBankroll": 7920,
-        "profitPeriodRatio": 0.2318,
-        "netToDrawdown": 4.6061,
+        "profitPeriodRatio": 0.2343,
+        "netToDrawdown": 4.8939,
         "series": {
           "bankroll": [
             {
@@ -214121,6 +214809,10 @@
             {
               "issue": 2026332,
               "value": 7080
+            },
+            {
+              "issue": 2026333,
+              "value": 7460
             }
           ],
           "equity": [
@@ -215331,6 +216023,10 @@
             {
               "issue": 2026332,
               "value": 6080
+            },
+            {
+              "issue": 2026333,
+              "value": 6460
             }
           ],
           "drawdown": [
@@ -216541,6 +217237,10 @@
             {
               "issue": 2026332,
               "value": 840
+            },
+            {
+              "issue": 2026333,
+              "value": 460
             }
           ],
           "hitRate": [
@@ -217750,6 +218450,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.2
+            },
+            {
+              "issue": 2026333,
               "value": 0.2
             }
           ]
@@ -218964,6 +219668,10 @@
           {
             "issue": 2026332,
             "value": 7080
+          },
+          {
+            "issue": 2026333,
+            "value": 7460
           }
         ],
         "equity": [
@@ -220174,6 +220882,10 @@
           {
             "issue": 2026332,
             "value": 6080
+          },
+          {
+            "issue": 2026333,
+            "value": 6460
           }
         ],
         "drawdown": [
@@ -221384,6 +222096,10 @@
           {
             "issue": 2026332,
             "value": 840
+          },
+          {
+            "issue": 2026333,
+            "value": 460
           }
         ],
         "hitRate": [
@@ -222594,6 +223310,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -222603,26 +223323,26 @@
       "note": "与诸葛策略相同的选号结果。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 30000,
-        "hitCount": 76,
-        "hitRate": 0.2517,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 30100,
+        "hitCount": 77,
+        "hitRate": 0.2541,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2333,
-        "cumulativeNet": 5720,
-        "roi": 0.1907,
-        "avgPerPeriod": 18.9404,
+        "cumulativeNet": 6090,
+        "roi": 0.2023,
+        "avgPerPeriod": 20.099,
         "maxConsecutiveMiss": 12,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1130,
-        "maxDrawdownRate": 0.0377,
-        "currentDrawdown": 790,
-        "finalBankroll": 6720,
+        "maxDrawdownRate": 0.0375,
+        "currentDrawdown": 420,
+        "finalBankroll": 7090,
         "peakBankroll": 7510,
-        "profitPeriodRatio": 0.2517,
-        "netToDrawdown": 5.0619,
+        "profitPeriodRatio": 0.2541,
+        "netToDrawdown": 5.3894,
         "series": {
           "bankroll": [
             {
@@ -223832,6 +224552,10 @@
             {
               "issue": 2026332,
               "value": 6720
+            },
+            {
+              "issue": 2026333,
+              "value": 7090
             }
           ],
           "equity": [
@@ -225042,6 +225766,10 @@
             {
               "issue": 2026332,
               "value": 5720
+            },
+            {
+              "issue": 2026333,
+              "value": 6090
             }
           ],
           "drawdown": [
@@ -226252,6 +226980,10 @@
             {
               "issue": 2026332,
               "value": 790
+            },
+            {
+              "issue": 2026333,
+              "value": 420
             }
           ],
           "hitRate": [
@@ -227461,6 +228193,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.2
+            },
+            {
+              "issue": 2026333,
               "value": 0.2
             }
           ]
@@ -228675,6 +229411,10 @@
           {
             "issue": 2026332,
             "value": 6720
+          },
+          {
+            "issue": 2026333,
+            "value": 7090
           }
         ],
         "equity": [
@@ -229885,6 +230625,10 @@
           {
             "issue": 2026332,
             "value": 5720
+          },
+          {
+            "issue": 2026333,
+            "value": 6090
           }
         ],
         "drawdown": [
@@ -231095,6 +231839,10 @@
           {
             "issue": 2026332,
             "value": 790
+          },
+          {
+            "issue": 2026333,
+            "value": 420
           }
         ],
         "hitRate": [
@@ -232305,6 +233053,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -232314,26 +233066,26 @@
       "note": "天罗候选的中间档位。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 33100,
-        "hitCount": 84,
-        "hitRate": 0.2781,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 33210,
+        "hitCount": 85,
+        "hitRate": 0.2805,
         "hitRate10": 0.2,
         "hitRate20": 0.25,
         "hitRate30": 0.2667,
-        "cumulativeNet": 6380,
-        "roi": 0.1927,
-        "avgPerPeriod": 21.1258,
+        "cumulativeNet": 6740,
+        "roi": 0.203,
+        "avgPerPeriod": 22.2442,
         "maxConsecutiveMiss": 10,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1160,
-        "maxDrawdownRate": 0.035,
-        "currentDrawdown": 520,
-        "finalBankroll": 7380,
+        "maxDrawdownRate": 0.0349,
+        "currentDrawdown": 160,
+        "finalBankroll": 7740,
         "peakBankroll": 7900,
-        "profitPeriodRatio": 0.2781,
-        "netToDrawdown": 5.5,
+        "profitPeriodRatio": 0.2805,
+        "netToDrawdown": 5.8103,
         "series": {
           "bankroll": [
             {
@@ -233543,6 +234295,10 @@
             {
               "issue": 2026332,
               "value": 7380
+            },
+            {
+              "issue": 2026333,
+              "value": 7740
             }
           ],
           "equity": [
@@ -234753,6 +235509,10 @@
             {
               "issue": 2026332,
               "value": 6380
+            },
+            {
+              "issue": 2026333,
+              "value": 6740
             }
           ],
           "drawdown": [
@@ -235963,6 +236723,10 @@
             {
               "issue": 2026332,
               "value": 520
+            },
+            {
+              "issue": 2026333,
+              "value": 160
             }
           ],
           "hitRate": [
@@ -237172,6 +237936,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.25
+            },
+            {
+              "issue": 2026333,
               "value": 0.25
             }
           ]
@@ -238386,6 +239154,10 @@
           {
             "issue": 2026332,
             "value": 7380
+          },
+          {
+            "issue": 2026333,
+            "value": 7740
           }
         ],
         "equity": [
@@ -239596,6 +240368,10 @@
           {
             "issue": 2026332,
             "value": 6380
+          },
+          {
+            "issue": 2026333,
+            "value": 6740
           }
         ],
         "drawdown": [
@@ -240806,6 +241582,10 @@
           {
             "issue": 2026332,
             "value": 520
+          },
+          {
+            "issue": 2026333,
+            "value": 160
           }
         ],
         "hitRate": [
@@ -242016,6 +242796,10 @@
           {
             "issue": 2026332,
             "value": 0.25
+          },
+          {
+            "issue": 2026333,
+            "value": 0.25
           }
         ]
       }
@@ -242025,26 +242809,26 @@
       "note": "天罗模式，历史命中率更高，但每期需要120元预算。",
       "mode": "tianluo",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 35370,
-        "hitCount": 90,
-        "hitRate": 0.298,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 35490,
+        "hitCount": 91,
+        "hitRate": 0.3003,
         "hitRate10": 0.3,
         "hitRate20": 0.3,
         "hitRate30": 0.3,
-        "cumulativeNet": 6930,
-        "roi": 0.1959,
-        "avgPerPeriod": 22.947,
+        "cumulativeNet": 7280,
+        "roi": 0.2051,
+        "avgPerPeriod": 24.0264,
         "maxConsecutiveMiss": 10,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1270,
-        "maxDrawdownRate": 0.0359,
-        "currentDrawdown": 230,
-        "finalBankroll": 7930,
-        "peakBankroll": 8160,
-        "profitPeriodRatio": 0.298,
-        "netToDrawdown": 5.4567,
+        "maxDrawdownRate": 0.0358,
+        "currentDrawdown": 0,
+        "finalBankroll": 8280,
+        "peakBankroll": 8280,
+        "profitPeriodRatio": 0.3003,
+        "netToDrawdown": 5.7323,
         "series": {
           "bankroll": [
             {
@@ -243254,6 +244038,10 @@
             {
               "issue": 2026332,
               "value": 7930
+            },
+            {
+              "issue": 2026333,
+              "value": 8280
             }
           ],
           "equity": [
@@ -244464,6 +245252,10 @@
             {
               "issue": 2026332,
               "value": 6930
+            },
+            {
+              "issue": 2026333,
+              "value": 7280
             }
           ],
           "drawdown": [
@@ -245674,6 +246466,10 @@
             {
               "issue": 2026332,
               "value": 230
+            },
+            {
+              "issue": 2026333,
+              "value": 0
             }
           ],
           "hitRate": [
@@ -246883,6 +247679,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.3
+            },
+            {
+              "issue": 2026333,
               "value": 0.3
             }
           ]
@@ -248097,6 +248897,10 @@
           {
             "issue": 2026332,
             "value": 7930
+          },
+          {
+            "issue": 2026333,
+            "value": 8280
           }
         ],
         "equity": [
@@ -249307,6 +250111,10 @@
           {
             "issue": 2026332,
             "value": 6930
+          },
+          {
+            "issue": 2026333,
+            "value": 7280
           }
         ],
         "drawdown": [
@@ -250517,6 +251325,10 @@
           {
             "issue": 2026332,
             "value": 230
+          },
+          {
+            "issue": 2026333,
+            "value": 0
           }
         ],
         "hitRate": [
@@ -251727,6 +252539,10 @@
           {
             "issue": 2026332,
             "value": 0.3
+          },
+          {
+            "issue": 2026333,
+            "value": 0.3
           }
         ]
       }
@@ -251736,26 +252552,26 @@
       "note": "用单一号码预期收益筛选，仅供对照。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 29410,
-        "hitCount": 75,
-        "hitRate": 0.2483,
-        "hitRate10": 0.1,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 29510,
+        "hitCount": 76,
+        "hitRate": 0.2508,
+        "hitRate10": 0.2,
         "hitRate20": 0.2,
         "hitRate30": 0.2333,
-        "cumulativeNet": 5870,
-        "roi": 0.1996,
-        "avgPerPeriod": 19.4371,
+        "cumulativeNet": 6240,
+        "roi": 0.2115,
+        "avgPerPeriod": 20.5941,
         "maxConsecutiveMiss": 13,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1210,
-        "maxDrawdownRate": 0.0411,
-        "currentDrawdown": 790,
-        "finalBankroll": 6870,
+        "maxDrawdownRate": 0.041,
+        "currentDrawdown": 420,
+        "finalBankroll": 7240,
         "peakBankroll": 7660,
-        "profitPeriodRatio": 0.2483,
-        "netToDrawdown": 4.8512,
+        "profitPeriodRatio": 0.2508,
+        "netToDrawdown": 5.157,
         "series": {
           "bankroll": [
             {
@@ -252965,6 +253781,10 @@
             {
               "issue": 2026332,
               "value": 6870
+            },
+            {
+              "issue": 2026333,
+              "value": 7240
             }
           ],
           "equity": [
@@ -254175,6 +254995,10 @@
             {
               "issue": 2026332,
               "value": 5870
+            },
+            {
+              "issue": 2026333,
+              "value": 6240
             }
           ],
           "drawdown": [
@@ -255385,6 +256209,10 @@
             {
               "issue": 2026332,
               "value": 790
+            },
+            {
+              "issue": 2026333,
+              "value": 420
             }
           ],
           "hitRate": [
@@ -256594,6 +257422,10 @@
             },
             {
               "issue": 2026332,
+              "value": 0.2
+            },
+            {
+              "issue": 2026333,
               "value": 0.2
             }
           ]
@@ -257808,6 +258640,10 @@
           {
             "issue": 2026332,
             "value": 6870
+          },
+          {
+            "issue": 2026333,
+            "value": 7240
           }
         ],
         "equity": [
@@ -259018,6 +259854,10 @@
           {
             "issue": 2026332,
             "value": 5870
+          },
+          {
+            "issue": 2026333,
+            "value": 6240
           }
         ],
         "drawdown": [
@@ -260228,6 +261068,10 @@
           {
             "issue": 2026332,
             "value": 790
+          },
+          {
+            "issue": 2026333,
+            "value": 420
           }
         ],
         "hitRate": [
@@ -261438,6 +262282,10 @@
           {
             "issue": 2026332,
             "value": 0.2
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -261447,26 +262295,26 @@
       "note": "动态选择号码数量，仅供对照。",
       "mode": null,
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 24140,
-        "hitCount": 59,
-        "hitRate": 0.1954,
-        "hitRate10": 0.1,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 24260,
+        "hitCount": 60,
+        "hitRate": 0.198,
+        "hitRate10": 0.2,
+        "hitRate20": 0.2,
         "hitRate30": 0.1667,
-        "cumulativeNet": 3590,
-        "roi": 0.1487,
-        "avgPerPeriod": 11.8874,
+        "cumulativeNet": 3940,
+        "roi": 0.1624,
+        "avgPerPeriod": 13.0033,
         "maxConsecutiveMiss": 14,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1270,
-        "maxDrawdownRate": 0.0526,
-        "currentDrawdown": 1040,
-        "finalBankroll": 4590,
+        "maxDrawdownRate": 0.0523,
+        "currentDrawdown": 690,
+        "finalBankroll": 4940,
         "peakBankroll": 5630,
-        "profitPeriodRatio": 0.1954,
-        "netToDrawdown": 2.8268,
+        "profitPeriodRatio": 0.198,
+        "netToDrawdown": 3.1024,
         "series": {
           "bankroll": [
             {
@@ -262676,6 +263524,10 @@
             {
               "issue": 2026332,
               "value": 4590
+            },
+            {
+              "issue": 2026333,
+              "value": 4940
             }
           ],
           "equity": [
@@ -263886,6 +264738,10 @@
             {
               "issue": 2026332,
               "value": 3590
+            },
+            {
+              "issue": 2026333,
+              "value": 3940
             }
           ],
           "drawdown": [
@@ -265096,6 +265952,10 @@
             {
               "issue": 2026332,
               "value": 1040
+            },
+            {
+              "issue": 2026333,
+              "value": 690
             }
           ],
           "hitRate": [
@@ -266306,6 +267166,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -267519,6 +268383,10 @@
           {
             "issue": 2026332,
             "value": 4590
+          },
+          {
+            "issue": 2026333,
+            "value": 4940
           }
         ],
         "equity": [
@@ -268729,6 +269597,10 @@
           {
             "issue": 2026332,
             "value": 3590
+          },
+          {
+            "issue": 2026333,
+            "value": 3940
           }
         ],
         "drawdown": [
@@ -269939,6 +270811,10 @@
           {
             "issue": 2026332,
             "value": 1040
+          },
+          {
+            "issue": 2026333,
+            "value": 690
           }
         ],
         "hitRate": [
@@ -271149,6 +272025,10 @@
           {
             "issue": 2026332,
             "value": 0.15
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
@@ -271158,26 +272038,26 @@
       "note": "慧算模式，先选8个核心号码，再根据历史表现动态决定是否补到12码。",
       "mode": "huisuan",
       "metrics": {
-        "totalPeriods": 302,
-        "betPeriods": 302,
-        "totalStake": 26020,
-        "hitCount": 67,
-        "hitRate": 0.2219,
-        "hitRate10": 0.1,
-        "hitRate20": 0.15,
+        "totalPeriods": 303,
+        "betPeriods": 303,
+        "totalStake": 26140,
+        "hitCount": 68,
+        "hitRate": 0.2244,
+        "hitRate10": 0.2,
+        "hitRate20": 0.2,
         "hitRate30": 0.1667,
-        "cumulativeNet": 5470,
-        "roi": 0.2102,
-        "avgPerPeriod": 18.1126,
+        "cumulativeNet": 5820,
+        "roi": 0.2226,
+        "avgPerPeriod": 19.2079,
         "maxConsecutiveMiss": 12,
-        "currentConsecutiveMiss": 2,
+        "currentConsecutiveMiss": 0,
         "maxDrawdown": 1270,
-        "maxDrawdownRate": 0.0488,
-        "currentDrawdown": 1040,
-        "finalBankroll": 6470,
+        "maxDrawdownRate": 0.0486,
+        "currentDrawdown": 690,
+        "finalBankroll": 6820,
         "peakBankroll": 7510,
-        "profitPeriodRatio": 0.2219,
-        "netToDrawdown": 4.3071,
+        "profitPeriodRatio": 0.2244,
+        "netToDrawdown": 4.5827,
         "series": {
           "bankroll": [
             {
@@ -272387,6 +273267,10 @@
             {
               "issue": 2026332,
               "value": 6470
+            },
+            {
+              "issue": 2026333,
+              "value": 6820
             }
           ],
           "equity": [
@@ -273597,6 +274481,10 @@
             {
               "issue": 2026332,
               "value": 5470
+            },
+            {
+              "issue": 2026333,
+              "value": 5820
             }
           ],
           "drawdown": [
@@ -274807,6 +275695,10 @@
             {
               "issue": 2026332,
               "value": 1040
+            },
+            {
+              "issue": 2026333,
+              "value": 690
             }
           ],
           "hitRate": [
@@ -276017,6 +276909,10 @@
             {
               "issue": 2026332,
               "value": 0.15
+            },
+            {
+              "issue": 2026333,
+              "value": 0.2
             }
           ]
         }
@@ -277230,6 +278126,10 @@
           {
             "issue": 2026332,
             "value": 6470
+          },
+          {
+            "issue": 2026333,
+            "value": 6820
           }
         ],
         "equity": [
@@ -278440,6 +279340,10 @@
           {
             "issue": 2026332,
             "value": 5470
+          },
+          {
+            "issue": 2026333,
+            "value": 5820
           }
         ],
         "drawdown": [
@@ -279650,6 +280554,10 @@
           {
             "issue": 2026332,
             "value": 1040
+          },
+          {
+            "issue": 2026333,
+            "value": 690
           }
         ],
         "hitRate": [
@@ -280860,6 +281768,10 @@
           {
             "issue": 2026332,
             "value": 0.15
+          },
+          {
+            "issue": 2026333,
+            "value": 0.2
           }
         ]
       }
