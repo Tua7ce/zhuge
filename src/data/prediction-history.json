@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:59:08.176Z",
+  "generated_at": "2026-12-29T01:30:52.125Z",
   "strategy": "诸葛策略 · 三才定码",
   "records": [
     {
@@ -9108,6 +9108,34 @@
       "stake": 100,
       "profit": 370,
       "cumulativeBankroll": -1360,
+      "strategy": "诸葛策略 · 三才定码"
+    },
+    {
+      "issue": 2026362,
+      "topZodiacs": [
+        "马",
+        "牛",
+        "鼠"
+      ],
+      "topNumbers": [
+        13,
+        43,
+        1,
+        6,
+        31,
+        7,
+        19,
+        42,
+        18,
+        49
+      ],
+      "predictedHitRate": 0.1873,
+      "predictedProbability": 0.1873,
+      "actualSpecial": 49,
+      "hit": true,
+      "stake": 100,
+      "profit": 370,
+      "cumulativeBankroll": -990,
       "strategy": "诸葛策略 · 三才定码"
     }
   ]
